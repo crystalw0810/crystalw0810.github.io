@@ -42,7 +42,7 @@ body {
 }
 
 /* everything else sits above the canvas */
-.masthead,
+/* NOTE: .masthead must stay position: fixed (theme default). Only these get position: relative. */
 #main,
 .site-footer,
 .page__footer {
@@ -50,7 +50,40 @@ body {
   z-index: 1;
 }
 
-.masthead { z-index: 20; }
+.masthead {
+  position: fixed;
+  top: 0;
+  z-index: 20;
+}
+
+/* The nav bar itself had a white theme background. */
+.greedy-nav {
+  background: transparent;
+
+  a { color: #dfe3e8; &:hover, &:focus { color: #ffffff; } }
+
+  button {
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 4px;
+
+    .navicon,
+    .navicon:before,
+    .navicon:after { background: #ffffff; }
+  }
+
+  .hidden-links {
+    background: rgba(10, 10, 12, 0.97);
+    border-color: rgba(255, 255, 255, 0.25);
+
+    a { color: #e8e8e8; &:hover { color: #ffffff; background: rgba(255, 255, 255, 0.1); } }
+
+    &:before { border-color: rgba(255, 255, 255, 0.25) transparent; }
+    &:after { border-color: rgba(10, 10, 12, 0.97) transparent; }
+  }
+}
+
+.masthead__menu-item--lg a { color: #ffffff; }
 
 /* ---- typography and links ---- */
 h1, h2, h3, h4, h5, h6 { color: $fg-strong; }
@@ -215,3 +248,41 @@ button:focus {
 }
 
 ::selection { background: #3b6ea8; color: #ffffff; }
+
+/* ---- other theme elements that ship with a white background ---- */
+.author__urls.social-icons {
+  background: rgba(10, 10, 12, 0.97);
+  border-color: rgba(255, 255, 255, 0.25);
+
+  a { color: #9cc6ff; }
+
+  &:before { border-color: rgba(255, 255, 255, 0.25) transparent; }
+  &:after { border-color: rgba(10, 10, 12, 0.97) transparent; }
+}
+
+@media (min-width: 925px) {
+  .author__urls.social-icons { background: transparent; border-color: transparent; }
+}
+
+.pagination li a,
+.pagination li span {
+  color: #cdd3d9;
+  border-color: rgba(255, 255, 255, 0.3);
+  background: transparent;
+}
+
+.pagination li a:hover { color: #ffffff; background: rgba(255, 255, 255, 0.12); }
+
+.toc {
+  background-color: rgba(16, 16, 20, 0.72);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #cdd3d9;
+}
+
+.page__comments-form { background: rgba(255, 255, 255, 0.06); }
+
+input, textarea, select {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e8e8e8;
+  border-color: rgba(255, 255, 255, 0.3);
+}
