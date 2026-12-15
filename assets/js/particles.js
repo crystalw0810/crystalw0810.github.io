@@ -7,6 +7,12 @@
 
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var small = window.innerWidth < 700;
+  // Hover interaction only on devices with a real mouse/trackpad (not touch) and when motion is allowed.
+  // Touch-first devices report a coarse pointer (a finger). Headless/desktop report 'none' or 'fine', so only 'coarse' counts as touch.
+  var coarse = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+  var touchOnly = coarse || (navigator.maxTouchPoints > 0 && !(window.matchMedia && window.matchMedia('(pointer: fine)').matches));
+  var finePointer = !touchOnly;
+  var hoverOK = !reduce && finePointer;
 
   particlesJS('particles-js', {
     particles: {
@@ -19,13 +25,20 @@
       move: { enable: !reduce, speed: 3, direction: 'none', random: false, straight: false, out_mode: 'out', bounce: false }
     },
     interactivity: {
-      detect_on: 'canvas',
+      // 'window' so the mouse is tracked across the whole page even though the canvas ignores pointer events
+      detect_on: 'window',
       events: {
-        onhover: { enable: !reduce && !small, mode: 'repulse' },
-        onclick: { enable: false, mode: 'push' },
+        onhover: { enable: hoverOK, mode: 'repulse' },
+        onclick: { enable: hoverOK, mode: 'push' },
         resize: true
       },
-      modes: { repulse: { distance: 200, duration: 0.4 } }
+      modes: {
+        grab: { distance: 400, line_linked: { opacity: 1 } },
+        bubble: { distance: 400, size: 40, duration: 2, opacity: 8, speed: 3 },
+        repulse: { distance: 200, duration: 0.4 },
+        push: { particles_nb: 4 },
+        remove: { particles_nb: 2 }
+      }
     },
     retina_detect: true
   });
