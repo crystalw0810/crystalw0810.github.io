@@ -1,0 +1,217 @@
+/* ==========================================================================
+   DARK THEME: black background with white particles behind every page.
+   Loaded after _home.scss. Plain SCSS only.
+   ========================================================================== */
+
+$bg: #000000;
+$fg: #e8e8e8;          /* body text */
+$fg-strong: #ffffff;   /* headings */
+$fg-muted: #b9c0c7;    /* secondary text */
+$link: #9cc6ff;        /* links */
+$link-hover: #c7deff;
+$panel: rgba(16, 16, 20, 0.72);      /* cards, sidebar */
+$panel-solid: rgba(10, 10, 12, 0.9); /* header */
+$edge: rgba(255, 255, 255, 0.2);
+$pill-bg: rgba(255, 255, 255, 0.1);
+$focus: #ffc53d;
+
+/* ---- background layer ---- */
+html { background: $bg; }
+
+body {
+  background: transparent;
+  color: $fg;
+}
+
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;   /* links and buttons above stay clickable */
+  background: $bg;
+}
+
+#particles-js canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* everything else sits above the canvas */
+.masthead,
+#main,
+.site-footer,
+.page__footer {
+  position: relative;
+  z-index: 1;
+}
+
+.masthead { z-index: 20; }
+
+/* ---- typography and links ---- */
+h1, h2, h3, h4, h5, h6 { color: $fg-strong; }
+
+a {
+  color: $link;
+
+  &:hover,
+  &:focus { color: $link-hover; }
+}
+
+strong, b { color: $fg-strong; }
+
+hr { border-color: $edge; }
+
+blockquote {
+  color: $fg-muted;
+  border-left-color: $link;
+}
+
+code,
+pre,
+.highlight,
+div.highlighter-rouge,
+figure.highlight {
+  background: rgba(255, 255, 255, 0.08);
+  color: $fg;
+}
+
+table {
+  color: $fg;
+
+  th, td { border-color: $edge; }
+  thead { background: rgba(255, 255, 255, 0.08); }
+  tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.04); }
+}
+
+/* ---- header / navigation ---- */
+.masthead {
+  background: $panel-solid;
+  border-bottom: 1px solid $edge;
+
+  a { color: #dfe3e8; &:hover { color: $fg-strong; } }
+}
+
+.masthead__menu-item--lg a { color: $fg-strong; }
+
+.greedy-nav {
+  button .navicon,
+  button .navicon:before,
+  button .navicon:after { background: $fg; }
+
+  .hidden-links {
+    background: rgba(10, 10, 12, 0.97);
+    border: 1px solid $edge;
+
+    a { color: #dfe3e8; &:hover { color: $fg-strong; } }
+  }
+}
+
+/* ---- home ---- */
+.home-hero {
+  &__name { color: $fg-strong; }
+  &__tagline { color: $link; }
+  &__intro { color: $fg; }
+
+  &__avatar {
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.9), 0 0 0 6px rgba(255, 255, 255, 0.25);
+  }
+
+  &__button {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #000000 !important;
+
+    &:hover { background: #dcdcdc; border-color: #dcdcdc; }
+
+    &--ghost {
+      background: transparent;
+      border-color: rgba(255, 255, 255, 0.75);
+      color: $fg-strong !important;
+
+      &:hover { background: rgba(255, 255, 255, 0.12); border-color: #ffffff; }
+    }
+  }
+
+  &__links a { color: $fg-muted; &:hover { color: $fg-strong; } }
+}
+
+/* ---- project cards ---- */
+.home-projects > h2,
+.wide-page > h1 { color: $fg-strong; }
+
+.wide-page__lead { color: $fg-muted; }
+
+.project-card {
+  background: $panel;
+  border-color: $edge;
+
+  &:hover,
+  &:focus-within { box-shadow: 0 6px 24px rgba(0, 0, 0, 0.6); border-color: rgba(255, 255, 255, 0.45); }
+
+  &__title a { color: $fg-strong; }
+
+  &__tags li {
+    background: $pill-bg;
+    color: #cfe2ff;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  &__summary { color: #cdd3d9; }
+  &__links a { color: $link; }
+}
+
+/* ---- inner pages: sidebar, content ---- */
+.page__content,
+.page,
+.archive,
+.sidebar { color: $fg; }
+
+.page__title,
+.archive__item-title a,
+.archive__subtitle { color: $fg-strong; }
+
+.page__meta,
+.page__date,
+.archive__item-excerpt { color: $fg-muted; }
+
+.sidebar {
+  .author__name { color: $fg-strong; }
+  .author__bio,
+  .author__urls li { color: $fg-muted; }
+  .author__urls a { color: $link; }
+  border-color: $edge;
+}
+
+.author__avatar img,
+img.author__avatar { border-radius: 50%; }
+
+.btn--inverse {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  color: $fg-strong !important;
+}
+
+.archive__item { border-color: $edge; }
+
+/* ---- footer ---- */
+.site-footer {
+  border-top: 1px solid $edge;
+  color: $fg-muted;
+  background: transparent;
+
+  a { color: $fg-muted; &:hover { color: $fg-strong; } }
+}
+
+/* ---- keyboard focus ---- */
+a:focus,
+button:focus {
+  outline: 3px solid $focus;
+  outline-offset: 2px;
+}
+
+::selection { background: #3b6ea8; color: #ffffff; }

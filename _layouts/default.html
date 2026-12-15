@@ -12,6 +12,8 @@ layout: compress
   </head>
 
   <body>
+    <!-- Particle background (fixed, behind all content) -->
+    <div id="particles-js" aria-hidden="true"></div>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
@@ -28,6 +30,9 @@ layout: compress
     </footer>
 
     {% include scripts.html %}
+
+    <script src="{{ base_path }}/assets/js/particles.min.js"></script>
+    <script src="{{ base_path }}/assets/js/particles.js"></script>
 
   </body>
 </html>
