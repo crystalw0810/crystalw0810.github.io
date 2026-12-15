@@ -1,0 +1,19 @@
+{% include base_path %}
+{% assign projects = site.portfolio | sort: "order" %}
+<ul class="project-grid">
+  {% for p in projects %}
+  <li class="project-card">
+    <h3 class="project-card__title"><a href="{{ base_path }}{{ p.url }}">{{ p.short_title | default: p.title }}</a></h3>
+    {% if p.tags %}
+    <ul class="project-card__tags">
+      {% for t in p.tags %}<li>{{ t }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    <p class="project-card__summary">{{ p.summary }}</p>
+    <p class="project-card__links">
+      <a href="{{ base_path }}{{ p.url }}">Read more</a>
+      {% if p.code %}<a href="{{ p.code }}">Code on GitHub</a>{% endif %}
+    </p>
+  </li>
+  {% endfor %}
+</ul>

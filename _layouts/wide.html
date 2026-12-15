@@ -1,0 +1,13 @@
+---
+layout: default
+---
+
+{% include base_path %}
+
+<main id="main" role="main">
+  <article class="wide-page">
+    <h1>{{ page.title }}</h1>
+    {% if page.lead %}<p class="wide-page__lead">{{ page.lead }}</p>{% endif %}
+    {{ content }}
+  </article>
+</main>

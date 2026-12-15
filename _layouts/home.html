@@ -1,0 +1,30 @@
+---
+layout: default
+---
+
+{% include base_path %}
+
+<main id="main" class="home" role="main">
+  <section class="home-hero" aria-labelledby="home-title">
+    <img class="home-hero__avatar" src="{{ site.author.avatar | prepend: '/images/' | prepend: base_path }}" alt="Portrait of {{ site.author.name }}" width="128" height="128">
+    <h1 id="home-title" class="home-hero__name">{{ site.author.name }}</h1>
+    {% if page.tagline %}<p class="home-hero__tagline">{{ page.tagline }}</p>{% endif %}
+    <div class="home-hero__intro">
+      {{ content }}
+    </div>
+    <ul class="home-hero__actions">
+      <li><a class="home-hero__button" href="#projects">See my projects</a></li>
+      <li><a class="home-hero__button home-hero__button--ghost" href="{{ base_path }}/cv/">View my CV</a></li>
+    </ul>
+    <ul class="home-hero__links">
+      {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>{% endif %}
+      {% if site.author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a></li>{% endif %}
+      {% if site.author.email %}<li><a href="mailto:{{ site.author.email }}">Email</a></li>{% endif %}
+    </ul>
+  </section>
+
+  <section id="projects" class="home-projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    {% include project-cards.html %}
+  </section>
+</main>

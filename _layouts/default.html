@@ -6,14 +6,6 @@ layout: compress
 
 <!doctype html>
 <html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
-  
-  <!-- particles.js container -->
-  <div id="particles-js"></div> <!-- stats - count particles -->
-  <div class="count-particles"></div> <!-- particles.js lib - https://github.com/VincentGarreau/particles.js -->
-  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script> <!-- stats.js lib -->
-  <script src="https://threejs.org/examples/js/libs/stats.min.js"></script>
-  <script src="assets/js/particles.js"></script>
-
   <head>
     {% include head.html %}
     {% include head/custom.html %}
@@ -26,12 +18,14 @@ layout: compress
 
     {{ content }}
 
-    <!-- <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div> -->
+    <footer class="site-footer">
+      <p>
+        &copy; {{ site.time | date: "%Y" }} {{ site.author.name }}
+        {% if site.author.github %}&middot; <a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
+        {% if site.author.email %}&middot; <a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
+        &middot; Built with <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a>
+      </p>
+    </footer>
 
     {% include scripts.html %}
 
