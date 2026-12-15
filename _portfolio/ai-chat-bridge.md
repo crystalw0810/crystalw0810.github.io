@@ -4,7 +4,7 @@ short_title: "AI Chat Bridge"
 summary: "Lets people who can't or won't install new apps, such as older adults, non-English speakers, and low-tech-confidence users, talk to an AI assistant from the chat app they already use."
 excerpt: "An open-source tool that lets people who can't or won't install new apps, such as older adults, people who read mostly in another language, and low-tech-confidence users, talk to an AI assistant from the chat app they already use every day."
 order: 1
-tags: ["Accessibility", "AI assistants", "Node.js", "Privacy by design"]
+topics: ["Accessibility", "AI assistants", "Node.js", "Privacy by design"]
 code: "https://github.com/crystalw0810/ai-chat-bridge"
 collection: portfolio
 ---

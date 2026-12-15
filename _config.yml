@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 title                    : "Crystal Wang"
-title_separator          : "|"
+title_separator          : "-"
 name                     : &name "Crystal Wang"
 description              : &description "Crystal Wang's portfolio: accessible AI tools for older adults, non-English speakers, and people who are not confident with new apps."
 url                      : https://crystalw0810.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
@@ -248,8 +248,8 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comments: true
+      share: false
+      comments: false
   # _portfolio
   - scope:
       path: ""
@@ -257,8 +257,8 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comment: true
+      share: false
+      comments: false
 
 
 # Sass/SCSS

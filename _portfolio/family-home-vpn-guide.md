@@ -4,7 +4,7 @@ short_title: "Family Home VPN Guide"
 summary: "A beginner-friendly guide and scripts for turning a Raspberry Pi into a private VPN gateway, written so that someone who has never used a command line can follow it."
 excerpt: "A beginner-friendly guide and set of scripts for turning a Raspberry Pi into a private VPN gateway that family members can use, written so that someone who has never used a command line can follow it."
 order: 2
-tags: ["Documentation", "Raspberry Pi", "Privacy", "Linux"]
+topics: ["Documentation", "Raspberry Pi", "Privacy", "Linux"]
 code: "https://github.com/crystalw0810/pi-home-vpn"
 collection: portfolio
 ---

@@ -4,7 +4,7 @@ short_title: "VR History Explorer"
 summary: "Immersive VR games that let learners travel to historical places in China, with step-by-step questions and hints built on learning theory."
 excerpt: "Immersive VR games built on CoSpaces that let learners travel to historical places in China, guided by learning theory."
 order: 3
-tags: ["Education", "VR", "Learning design"]
+topics: ["Education", "VR", "Learning design"]
 collection: portfolio
 ---
 
