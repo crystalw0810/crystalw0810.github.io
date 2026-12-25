@@ -9,54 +9,81 @@ redirect_from:
 
 {% include base_path %}
 
+[Download CV (PDF)](/files/crystal-wang-cv.pdf)
+
 Education
-======
-* International Educational Development, Columbia University, Sep 2021 - May 2023
-* International Arts Management and Economics, Columbia College Chicago, Sep 2016 - May 2020
+=========
 
-Work experience
-======
-* Sprint 2022: Tiz EdTech
-  * Analyzed and reported the New York State Test Results of P.S. 183 Robert L. Stevenson school on many aspects, including school quality, proficiency rates, gender, race, economic status, disabilities, and comparison with NYS District #2.
-  * Organized and analyzed the Social Emotional Learning data from Mental Health Center to help students develop healthy identities, manage emotions, achieve personal and collective goals, and make responsible decisions.
-  * Prepared and analyzed social network analysis from Stanford University's MOOC User Action Dataset to determine the relationship between target course activities and student drop-out actions.
+### Columbia University  
+*Sep 2021 – May 2023*
 
-* Spring 2021: The Human Rights Educational Center and the Ecovillage
-  * Designed a practice-based curriculum for local students in South Africa, Mpumalanga Province, to introduce human rights and environmental topics.
-  * Created and evaluated student assignments to appropriately demonstrate the ability to understand the direct interconnectedness between human life and the environment.
-  * Guided students in identifying appropriate research topics to ensure students practically engaged in building their own houses, protecting water from pollution, and preserving the environment.
+Graduate study in International Educational Development
 
-  
-Skills
-======
-* Curriculum Design
-* Programming Language 
-  * Python
-  * R
-  * Java
-  * C++
-  * Javascript
-* Photoshop
-* Adobe Premiere
+### Columbia College Chicago  
+*Sep 2016 – May 2020*
 
-Projects
-======
-* VR History Explorer
-  * Created immersive VR games called “VR History Explorer” on CoSpaces with learning theories to allow learners to transport themselves to different historical places in China, utilizing equirectangular images as supportive techniques.
-  * Guided learners to build their knowledge of historical concepts step by step through multiple-choice questions with NPC, introduced them to a fragment of history each time and provided suitable scaffoldings and hints at proper times.
+International Arts Management and Economics
 
-* AI Chat Bridge ([code](https://github.com/crystalw0810/ai-chat-bridge))
-  * Designed an accessibility-first tool that lets people who cannot or will not install new apps (older adults, people who read mostly in another language, low-tech-confidence users) reach an AI assistant from the chat app they already use. Directed AI-assisted development.
-  * Specified the experience: one-scan setup with a helper, voice-message input, gentle handling of delayed replies, and a separate private conversation and memory for each person.
+Experience
+==========
 
-* Home VPN for Families ([code](https://github.com/crystalw0810/pi-home-vpn))
-  * Designed a beginner-friendly, step-by-step guide (with a check after every step, troubleshooting, and an AI-assistant handoff file) for setting up a private VPN gateway on a Raspberry Pi that non-technical family members can use. Directed AI-assisted development.
+### Tiz EdTech · Internship  
+*2022*
 
-* Shiny Investment
-  * Developed an interactive web dashboard with Shiny in R, which users can calculate expected portfolio return on bond, fix income and US equity. Visualize the prediction with ggplot2. Deployed on AWS EC2
+- Worked with Shiyao Wei to compare test participation and proficiency at P.S. 183 and across New York City’s District 2, examining differences by grade and economic status.
+- Organized and analyzed social and emotional learning survey data. Used network analysis to explore how learners interacted with activities in an online course.
+
+### The Human Rights Educational Center and the Ecovillage  
+*Spring 2021*
+
+- Designed a human rights and environmental curriculum for students in Mpumalanga, South Africa. Guided research on housing and water pollution and assessed student work.
+
+Selected projects
+=================
+
+### [New York State Test Results Analysis](https://crystalw0810.github.io/portfolio/new-york-state-test-results-analysis/)  
+*Python · JavaScript*
+
+Built an AI-assisted reanalysis of test participation at P.S. 183 and in District 2. The interactive report shows how missing scores could affect comparisons when 75.4% of students at the school and 48.0% across the district took the 2021 English exam.
+
+### [AI Chat Bridge](https://crystalw0810.github.io/portfolio/ai-chat-bridge/)  
+*Node.js · Messaging APIs*
+
+Designed an AI assistant that works inside familiar chat apps. Directed development with AI coding tools, including guided setup, voice input and separate conversation histories for each user.
+
+### [VR History Explorer](https://crystalw0810.github.io/portfolio/vr-history-explorer/)  
+*CoSpaces · Learning design*
+
+Worked on a team of four to design two panoramic history puzzles. Learners examine clues at Beijing Ancient Observatory and the Great Wall, then revisit their answers with hints from a virtual guide.
+
+### [Family Home VPN Guide](https://crystalw0810.github.io/portfolio/family-home-vpn-guide/)  
+*Raspberry Pi*
+
+Wrote setup instructions with verification steps and troubleshooting guidance for families configuring a private VPN gateway.
+
+### [Social Network Analysis of MOOC Participation](https://crystalw0810.github.io/portfolio/mooc-social-network-analysis/)  
+*Python · JavaScript*
+
+Mapped 411,749 actions across 7,047 learners and 97 course activities in an AI-assisted reanalysis. Compared shared audiences and excluded dropout labels after finding 15,116 action IDs without matching labels.
+
+### [Shiny Investment](https://crystalw0810.github.io/portfolio/shiny-investment/)  
+*R · Shiny · ggplot2 · AWS EC2*
+
+Built and deployed an interactive dashboard to estimate portfolio returns across fixed income and U.S. equities.
 
 Publications
+============
+
+Feng, Y., Li, K., & **Wang, Y.** (2021). [Portfolio construction of energy-related assets](/publication/Portfolio-Construction-of-Energy-Related-Assets). *E3S Web of Conferences, 275*, 01001. [DOI](https://doi.org/10.1051/e3sconf/202127501001)
+
+Skills
 ======
-  <ul>{% for post in site.publications reversed %}
+
+- **Programming and analysis** — Python, R, Java, C++, JavaScript, Shiny, ggplot2
+- **Learning design and media** — Curriculum design, CoSpaces, Adobe Photoshop, Adobe Premiere
+
+{% for post in site.publications reversed %}
+  {% unless post.url contains 'Portfolio-Construction-of-Energy-Related-Assets' %}
     {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+  {% endunless %}
+{% endfor %}
