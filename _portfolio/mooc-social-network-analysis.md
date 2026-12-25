@@ -3,7 +3,7 @@ title: "Social Network Analysis of MOOC Participation"
 short_title: "Social Network Analysis of MOOC Participation"
 summary: "One course activity ranked third by action count but 27th by number of learners. Explore participation and audience overlap across 97 activities in an online course."
 excerpt: "Which course activities reached the most learners, and which attracted the same people?"
-order: 6
+order: 5
 inline_slides: mooc
 topics: ["Education", "Network analysis", "Python", "JavaScript"]
 code: "https://github.com/crystalw0810/crystalw0810.github.io/tree/master/files/mooc"

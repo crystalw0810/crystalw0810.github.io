@@ -3,7 +3,7 @@ title: "New York State Test Results Analysis"
 short_title: "New York State Test Results Analysis"
 summary: "An interactive study of how test participation affects comparisons between a Manhattan elementary school and its district in English and math."
 excerpt: "How much can test scores tell us about a school when many students did not take the exam?"
-order: 5
+order: 1
 inline_slides: ps183
 topics: ["Education", "Python", "Data visualization"]
 code: "https://github.com/crystalw0810/New-York-State-Test-Results-Analysis"

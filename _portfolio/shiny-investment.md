@@ -3,7 +3,7 @@ title: "Shiny Investment"
 short_title: "Shiny Investment"
 summary: "An interactive web dashboard in R that calculates expected portfolio return across bonds, fixed income, and US equity, with ggplot2 visualizations."
 excerpt: "An interactive Shiny dashboard in R for calculating expected portfolio return on bonds, fixed income and US equity."
-order: 4
+order: 6
 topics: ["R", "Shiny", "Data visualization", "AWS"]
 collection: portfolio
 ---
