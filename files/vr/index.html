@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VR History Explorer · Yingxuan Wang</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fcfcf8;color:#173b3c;font:17px/1.58 system-ui,sans-serif}main{width:min(92%,920px);margin:36px auto 75px}
+h1,h2{font:normal clamp(40px,7vw,75px)/1.08 Georgia,serif;margin:30px 0 16px;letter-spacing:-.035em}h2{font-size:clamp(29px,4vw,40px)}p{max-width:76ch}header,footer,small{font-size:14px;color:#456565}header{display:flex;justify-content:space-between;gap:10px;border-bottom:2px solid #224b49;padding-bottom:13px}header b{letter-spacing:.1em;color:#036761}
+video,img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}video{background:#132c31}button,a{font:inherit;color:#006860}button{border:1px solid #9fbbb6;border-radius:6px;background:white;padding:9px 13px;cursor:pointer;font-size:15px}button:hover,button[aria-pressed=true]{background:#125956;color:white}button:focus-visible,a:focus-visible{outline:3px solid #c77935}nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}#caption{padding:12px 17px;background:#163b3c;color:white;min-height:74px;font-size:16px}section,footer{border-top:1px solid #bcd2cd;margin-top:32px;padding-top:4px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:22px 0}h3{margin:0 0 10px}#answers{display:grid;gap:8px}#answers button{text-align:left}#reply{margin:12px 0;background:#e5f2ef;padding:14px;font-size:16px}summary{cursor:pointer;color:#006860}footer{padding-top:20px}@media(max-width:680px){.grid{grid-template-columns:1fr}body{font-size:16px}main{margin-top:18px}}
+</style>
+<main>
+<header><b>LEARNING DESIGN</b><span>CoSpaces · Grades 9–12</span></header>
+<h1>VR History Explorer</h1>
+<p>How can students use what they see at a historical site to explain what people did there? Our team built two panoramic puzzles for high school history classes in China.</p>
+<video controls playsinline preload="metadata" poster="observatory.jpg" src="tour.mp4" aria-label="Silent CoSpaces walkthrough with descriptions below"></video>
+<div id="caption">Choose a chapter or press play to follow the clues.</div>
+<nav aria-label="Video chapters"><button data-t="0">00:00 · Start</button><button data-t="6">00:06 · Observatory</button><button data-t="58">00:58 · Great Wall</button><button data-t="104">01:44 · Reflection</button></nav>
+<small>Silent walkthrough from the original team recording · 1 min 50 sec</small>
+<details><summary>Read the scene descriptions</summary><ol id="list"></ol></details>
+<section><h2>What counts as a clue?</h2>
+<p>Try two questions adapted from the prototype. Pick the explanation that the image supports most directly.</p>
+<nav aria-label="Scene"><button id="one">Beijing Ancient Observatory</button><button id="two">Great Wall</button></nav>
+<div class="grid"><img id="photo" src="observatory.jpg" alt="Metal instruments on a rooftop"><div><h3 id="question"></h3><div id="answers"></div><div id="reply" role="status"></div></div></div>
+</section>
+<section><h2>From a correct answer to a historical argument</h2>
+<p>In the original game, a wrong answer sends the learner back to inspect the scene. At the observatory, players collect six fragments. At the Great Wall, they assemble a map. Completing either puzzle leaves a question for the teacher. Which clues did the learner actually use?</p>
+<p>In a proposed 45-minute lesson, pairs compare a scene with a dated source and design a puzzle of their own. Each pair writes a hint that points to a detail without giving away the answer. Students can work from still images and written descriptions without a headset.</p>
+<p><a href="VR-History-Explorer.pdf">Read the case study, lesson plan and scoring rubric (PDF)</a></p>
+</section>
+<footer>Original MSTU 5000 project by Yiran Ma, Jiayue Li, Zhuoer Chen and Yingxuan Wang. This AI-assisted revision adds an annotated walkthrough, two browser exercises and a proposed classroom assessment. The team materials document the prototype without reporting student outcomes.</footer>
+</main>
+<script>
+const cues=[[0,'The learner chooses a topic in the main room.'],[6,'At the observatory, a guide asks what the rooftop was used for.'],[13,'After an incorrect choice, the learner looks again at the instruments.'],[20,'The correct answer reveals a fragment. A second question asks about the dynasty.'],[31,'The learner examines an instrument and selects the sextant.'],[40,'The search for the remaining fragments moves from the sky to the ground.'],[54,'The learner returns to the main room and selects another topic.'],[60,'Clues about geography and construction point to the Great Wall.'],[73,'A question asks the learner to place a conversation in a historical period.'],[80,'The learner opens notes on the watchtower and its roof.'],[90,'A diagram explains openings in the wall. The learner looks for missing map pieces.'],[100,'After completing the map, the learner receives questions for class discussion.'],[105,'How did the wall’s purpose change over time? What evidence could help answer this?']];
+const by=id=>document.getElementById(id),video=document.querySelector('video');
+for(const [t,line] of cues){let li=document.createElement('li');li.textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0')+' · '+line;by('list').append(li)}
+video.ontimeupdate=()=>{by('caption').textContent=cues.filter(c=>c[0]<=video.currentTime).pop()[1]};
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{video.currentTime=Number(b.dataset.t);video.play().catch(()=>by('caption').textContent='Press play to continue.')});
+const scenes=[
+['observatory.jpg','Curved metal instruments stand on an open rooftop with a wide view of the sky.','Which feature best supports the idea that people observed the sky here?',['The tall buildings in the distance','The curved instruments in the open air','The color of the roof'],1,'Look for a tool someone could use to measure a position.','The instruments and open sky support an observation site. The skyline alone cannot date the instruments.'],
+['wall.jpg','A stairway climbs toward an elevated roofed tower with openings above the wall.','What can the tower’s position help us infer?',['A lookout could see along the wall.','One dynasty built every section.','Each guard worked the same hours.'],0,'Imagine the view from the top of the stairs.','An elevated lookout offers a wider view. To establish a construction date or a guard’s schedule, we would need another source.']];
+function scene(i){
+ const [img,alt,q,opts,answer,hint,why]=scenes[i];
+ by('photo').src=img;by('photo').alt=alt;by('question').textContent=q;
+ by('answers').replaceChildren();by('reply').textContent='Choose an answer to see feedback.';
+ ['one','two'].forEach((id,j)=>by(id).setAttribute('aria-pressed',i===j));
+ opts.forEach((o,j)=>{let b=document.createElement('button');b.textContent=o;b.onclick=()=>{for(const x of by('answers').children)x.setAttribute('aria-pressed',x===b);by('reply').textContent=j===answer?why:'Try again. '+hint};by('answers').append(b)});
+}
+by('one').onclick=()=>scene(0);by('two').onclick=()=>scene(1);scene(0);
+if(window.frameElement && window.ResizeObserver){
+ document.querySelector('header').hidden=true;
+ const main=document.querySelector('main');
+ main.style.margin='0 auto';
+ main.style.padding='16px 0';
+ const bottom=document.querySelector('footer');
+ bottom.style.display='none';
+ document.querySelector('header').style.display='none';
+ document.querySelector('h1').style.display='none';
+ document.querySelector('main > p').style.display='none';
+ new ResizeObserver(()=>{window.frameElement.style.height=Math.ceil(main.getBoundingClientRect().height+4)+'px'}).observe(main)
+}
+</script></html>
