@@ -10,4 +10,4 @@ redirect_from:
 
 I have a background in art management and international education, with experience in data and IT. Through graduate study, I want to combine data science and software development to build learning tools and evaluate how well they serve people with different needs.
 
-My current focus is accessible AI tools for people who are often left out of the technology conversation: older adults, people who read mostly in a language other than English, and anyone who is not confident with new apps. I design tools that meet people where they already are, and I use AI assistance to build them.
+My work explores how AI can expand access to learning and knowledge, particularly for people facing linguistic, technological, or resource barriers. By combining human-centered design with data analysis, I aim to build tools that fit naturally into how people learn and work.
