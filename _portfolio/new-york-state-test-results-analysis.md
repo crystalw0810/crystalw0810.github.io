@@ -23,7 +23,11 @@ That difference led me to ask how much the comparison might change if everyone h
 
 ## Explore the results
 
-[Download the interactive report](https://github.com/crystalw0810/New-York-State-Test-Results-Analysis/raw/refs/heads/main/docs/index.html) and open it in a browser. Switch between English and math, then move the sliders to explore how different assumptions about students who missed the exam affect the comparison. The report also shows results by grade and economic status.
+Switch between English language arts (ELA) and math. Move the sliders to see how assumptions about students who missed the exam affect the comparison. You can also explore results by grade and economic status.
+
+<a href="/files/ps183/interactive-report.html" target="_blank" rel="noopener">Open the report in a new tab</a> · <a href="/files/ps183/interactive-report.html" download="PS183-interactive-report.html">Download for offline use</a>
+
+<iframe src="/files/ps183/interactive-report.html" title="P.S. 183 and District 2 interactive assessment report" loading="lazy" style="display:block;width:100%;height:720px;border:0;margin:1.25em 0;"></iframe>
 
 ## About the project
 
