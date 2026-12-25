@@ -13,3 +13,11 @@ dialog.ps183-large::backdrop { background:rgba(5,16,20,.85); }
 dialog.ps183-large #ps183 { margin:0; }
 dialog.ps183-large .ps-nav { padding:0 10px 10px; }
 body:has(dialog.ps183-large[open]) { overflow:hidden; }
+
+.project-card--ps183 { min-width:0; grid-column:1 / -1; }
+.project-card--ps183 #ps183 { z-index:2; margin:1em auto; max-width:880px; }
+@media (max-width:420px) {
+  #ps183 .ps-nav:not([hidden]) { font-size:14px; gap:.15em; }
+  #ps183 .ps-nav span { min-width:3.25em; }
+  #ps183 button { padding:0 .42em; }
+}

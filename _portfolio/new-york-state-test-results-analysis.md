@@ -4,6 +4,7 @@ short_title: "New York State Test Results Analysis"
 summary: "An interactive study of how test participation affects comparisons between a Manhattan elementary school and its district in English and math."
 excerpt: "How much can test scores tell us about a school when many students did not take the exam?"
 order: 5
+inline_slides: ps183
 topics: ["Education", "Python", "Data visualization"]
 code: "https://github.com/crystalw0810/New-York-State-Test-Results-Analysis"
 collection: portfolio
@@ -12,22 +13,7 @@ collection: portfolio
 **Code:** [github.com/crystalw0810/New-York-State-Test-Results-Analysis](https://github.com/crystalw0810/New-York-State-Test-Results-Analysis)  
 **Tools:** Python, JavaScript, HTML, CSS
 
-<div id="ps183" role="region" aria-label="Who took the test? Presentation" aria-roledescription="slideshow" tabindex="0">
-  <div class="ps-track" tabindex="-1">
-    {% for number in (1..13) %}
-    {% assign filename = number | prepend: "0" | slice: -2, 2 %}
-    <img src="{{ site.baseurl }}/files/ps183/slide-{{ filename }}.png" alt="Slide {{ number }} of 13" width="1680" height="945" {% unless forloop.first %}loading="lazy"{% endunless %} draggable="false" />
-    {% endfor %}
-  </div>
-  <div class="ps-nav" hidden>
-    <button type="button" data-ps="prev" aria-label="Previous slide" disabled>←</button>
-    <span aria-live="polite" aria-atomic="true">1 / 13</span>
-    <button type="button" data-ps="next" aria-label="Next slide">→</button>
-    <button type="button" data-ps="expand" aria-expanded="false">Expand</button>
-  </div>
-</div>
-<link rel="stylesheet" href="{{ site.baseurl }}/files/ps183/viewer.css" />
-<script defer src="{{ site.baseurl }}/files/ps183/viewer.js"></script>
+{% include ps183-slides.html %}
 
 ## Who took the test?
 

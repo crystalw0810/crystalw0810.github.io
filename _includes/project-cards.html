@@ -2,7 +2,7 @@
 {% assign projects = site.portfolio | sort: "order" %}
 <ul class="project-grid">
   {% for p in projects %}
-  <li class="project-card">
+  <li class="project-card{% if p.inline_slides == 'ps183' %} project-card--ps183{% endif %}">
     <h3 class="project-card__title"><a href="{{ base_path }}{{ p.url }}">{{ p.short_title | default: p.title }}</a></h3>
     {% if p.topics %}
     <ul class="project-card__tags">
@@ -10,6 +10,7 @@
     </ul>
     {% endif %}
     <p class="project-card__summary">{{ p.summary }}</p>
+    {% if p.inline_slides == 'ps183' %}{% include ps183-slides.html %}{% endif %}
     <p class="project-card__links">
       <a href="{{ base_path }}{{ p.url }}">Read more</a>
       {% if p.code %}<a href="{{ p.code }}">Code on GitHub</a>{% endif %}
