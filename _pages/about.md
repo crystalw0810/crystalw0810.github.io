@@ -1,7 +1,7 @@
 ---
 permalink: /
 layout: home
-tagline: "Accessible AI tools for people that technology often leaves out"
+tagline: "Building accessible AI tools for learning and everyday life."
 description: "Crystal Wang's portfolio: accessible AI tools for older adults, non-English speakers, and people who are not confident with new apps."
 redirect_from:
   - /about/
