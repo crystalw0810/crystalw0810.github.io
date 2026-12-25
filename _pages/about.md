@@ -1,13 +1,13 @@
 ---
 permalink: /
 layout: home
-tagline: "Accessible AI tools for people that technology often leaves out"
-description: "Crystal Wang's portfolio: accessible AI tools for older adults, non-English speakers, and people who are not confident with new apps."
+tagline: "Education data and accessible AI"
+description: "Crystal Wang explores participation in education through data analysis and builds accessible AI tools for everyday use."
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I have a background in art management and international education, with experience in data and IT. My passion for technology drives me to pursue a Master’s in Computer Science, where I aim to combine my skills to create innovative and impactful products.
+My background is in arts management and international education. Whether I’m analyzing test scores or designing an AI tool, I start by asking who gets left out.
 
-My current focus is accessible AI tools for people who are often left out of the technology conversation: older adults, people who read mostly in a language other than English, and anyone who is not confident with new apps. I design tools that meet people where they already are, and I use AI assistance to build them.
+In my analysis of New York State test results, I explored how students who missed the exam could affect comparisons between a school and its district. I built AI Chat Bridge so people can ask an AI assistant questions in their own language through a chat app they already use.
