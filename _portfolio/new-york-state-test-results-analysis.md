@@ -27,4 +27,4 @@ That difference led me to ask how much the comparison might change if everyone h
 
 ## About the project
 
-Shiyao Wei and I originally analyzed New York State assessment results for a class project. I revisited our work with AI assistance to build a reproducible Python analysis and an interactive report. The study covers 2016–2019 and 2021.
+During my internship at Tiz EdTech, I worked with Shiyao Wei to analyze New York State assessment results. I revisited our work with AI assistance to build a reproducible Python analysis and an interactive report. The study covers 2016–2019 and 2021.
