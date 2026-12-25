@@ -10,7 +10,8 @@ collection: portfolio
 ---
 
 **Code:** [github.com/crystalw0810/New-York-State-Test-Results-Analysis](https://github.com/crystalw0810/New-York-State-Test-Results-Analysis)  
-**Tools:** Python, JavaScript, HTML, CSS
+**Tools:** Python, JavaScript, HTML, CSS  
+**Presentation:** [Who took the test? (PDF, 13 slides)]({{ site.baseurl }}/files/PS183-Study.pdf)
 
 ## Who took the test?
 
