@@ -1,0 +1,16 @@
+<div id="mooc" role="region" aria-label="Who uses each course activity? Presentation" aria-roledescription="slideshow" tabindex="0">
+  <div class="ps-track" tabindex="-1">
+    {% for number in (1..8) %}
+    {% assign filename = number | prepend: "0" | slice: -2, 2 %}
+    <img src="{{ site.baseurl }}/files/mooc/slide-{{ filename }}.jpg" alt="Slide {{ number }} of 8" width="1680" height="945" {% if page.inline_slides != "mooc" or forloop.first == false %}loading="lazy"{% endif %} draggable="false" />
+    {% endfor %}
+  </div>
+  <div class="ps-nav" hidden>
+    <button type="button" data-ps="prev" aria-label="Previous slide" disabled>←</button>
+    <span aria-live="polite" aria-atomic="true">1 / 8</span>
+    <button type="button" data-ps="next" aria-label="Next slide">→</button>
+    <button type="button" data-ps="expand" aria-expanded="false">Expand</button>
+  </div>
+</div>
+<link rel="stylesheet" href="{{ site.baseurl }}/files/mooc/viewer.css?v=2" />
+<script defer src="{{ site.baseurl }}/files/mooc/viewer.js"></script>
