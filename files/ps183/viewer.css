@@ -1,0 +1,15 @@
+#ps183 { margin: 1.3em 0 1.7em; position:relative; max-width:100%; min-width:0; }
+#ps183 .ps-track { display:flex; width:100%; overflow-x:auto; scroll-snap-type:x mandatory; overscroll-behavior-x:contain; border:1px solid #94a3b855; background:white; box-sizing:border-box; }
+#ps183 .ps-track img { width:100%; height:auto; aspect-ratio:16/9; flex:0 0 100%; min-width:0; display:block; margin:0; padding:0; object-fit:contain; border:0; border-radius:0; }
+#ps183 .ps-nav:not([hidden]) { display:flex; align-items:center; gap:.35em; margin-top:.5em; font-size:16px; font-variant-numeric:tabular-nums; }
+#ps183 button { font:inherit; color:inherit; background:transparent; border:1px solid #94a3b877; border-radius:5px; padding:0 .65em; height:44px; min-width:44px; cursor:pointer; }
+#ps183 .ps-nav span { min-width:4em; text-align:center; }
+#ps183 button[data-ps="expand"] { margin-left:auto; }
+#ps183 button:disabled { opacity:.35; cursor:default; }
+#ps183 button:enabled:hover { background:#94a3b822; }
+#ps183 button:focus-visible,#ps183:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+dialog.ps183-large { padding:0; margin:auto; width:min(96vw,calc((100dvh - 86px)*16/9)); max-width:96vw; max-height:98dvh; border:0; background:white; color:#20383b; }
+dialog.ps183-large::backdrop { background:rgba(5,16,20,.85); }
+dialog.ps183-large #ps183 { margin:0; }
+dialog.ps183-large .ps-nav { padding:0 10px 10px; }
+body:has(dialog.ps183-large[open]) { overflow:hidden; }
