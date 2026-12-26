@@ -11,18 +11,28 @@ redirect_from:
 
 [Download CV (PDF)](/files/crystal-wang-cv.pdf)
 
-Education
-=========
+Education and Training
+======================
 
-### Columbia University  
-*Sep 2021 – May 2023*
+### NYU Tandon School of Engineering  
+*Aug 2023*
 
-Graduate study in International Educational Development
+Preparatory Course for Graduate Studies in Computing · Completed with Distinction
+
+### Teachers College, Columbia University  
+*Sep 2021 – Dec 2022*
+
+Graduate coursework in International Educational Development
+
+### Beijing International Studies University  
+*Jun 2021*
+
+Bachelor of Economics in Trade Economics
 
 ### Columbia College Chicago  
-*Sep 2016 – May 2020*
+*May 2020*
 
-International Arts Management and Economics
+Bachelor of Arts in International Arts Management · Minor in Video Production
 
 Experience
 ==========
