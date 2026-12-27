@@ -59,16 +59,17 @@ Experience
 - Researched case studies and drafted speeches and slides for 7–8 public lectures, including talks on the history of technology and the ethics of AI in education. Helped shorten lecture preparation from months to weeks.
 - Taught Professor Liu in person to refine prompts using his own Word documents and PowerPoint slides. He learned to request revisions and check AI responses independently.
 
-### Tiz EdTech · Internship  
-*2022*
+### Education Data Analyst Intern  
+*Tiz EdTech · Mar 2022 – May 2022*
 
 - Worked with Shiyao Wei to compare test participation and proficiency at P.S. 183 and across New York City’s District 2, examining differences by grade and economic status.
 - Organized and analyzed social and emotional learning survey data. Used network analysis to explore how learners interacted with activities in an online course.
 
-### The Human Rights Educational Center and the Ecovillage  
-*Spring 2021*
+### Curriculum Designer  
+*The Human Rights Educational Center and the Ecovillage · Remote · Sep 2021 – Dec 2021*
 
-- Designed a human rights and environmental curriculum for students in Mpumalanga, South Africa. Guided research on housing and water pollution and assessed student work.
+- Developed a curriculum and syllabus introducing students to scholarships in education and student affairs.
+- Guided students in choosing research topics and designed and evaluated assignments to assess their understanding of the coursework.
 
 Selected projects
 =================
