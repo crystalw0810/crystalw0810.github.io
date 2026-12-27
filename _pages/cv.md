@@ -86,6 +86,7 @@ Experience
 <div class="cv-entry">
   <div class="cv-heading">
     <h3>Co-Founder &amp; Product Lead</h3>
+    <span class="cv-date">Jan 2023 – Jul 2025</span>
   </div>
   <div class="cv-detail">VR Explore · Educational Technology</div>
   <ul>
