@@ -46,6 +46,7 @@ Education
     <span class="cv-date">Sep 2016 – May 2020</span>
   </div>
   <div class="cv-detail">Bachelor of Arts in International Arts Management <span style="display:inline-block; font-size:0.96em; opacity:0.85">/ Minor in Video Production</span></div>
+  <div class="cv-detail"><em>Full scholarship through the BISU–CCC dual-degree program</em></div>
 </div>
 
 <div class="cv-entry">
