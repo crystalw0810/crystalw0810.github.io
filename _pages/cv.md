@@ -29,6 +29,14 @@ redirect_from:
 .cv-stack {font-size:.82em;opacity:.85}
 .cv-project p {margin:.35em 0 0;font-size:.92em;line-height:1.55}
 @media(max-width:700px){.cv-heading {flex-direction:column;align-items:flex-start;gap:.18em}}
+.archive {--cv-accent:#9cc6ff;--cv-ink:#e8e8e8;--cv-muted:#b8c6d6;color:var(--cv-ink)}
+.archive h2,.archive a,.archive a:visited,.archive li::marker {color:var(--cv-accent)}
+.archive .cv-heading h3,.archive .cv-heading h3 a,.archive .cv-heading h3 a:visited,
+.archive .cv-detail,.archive .cv-detail em,.archive p,.archive li,.archive strong {color:var(--cv-ink)}
+.archive .cv-date,.archive .cv-stack {color:var(--cv-muted);opacity:1}
+.archive .cv-heading h3 a {text-decoration:underline;text-decoration-color:var(--cv-accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+.archive a:hover,.archive a:focus-visible,.archive .cv-heading h3 a:is(:hover,:focus-visible) {color:var(--cv-accent);text-decoration:underline}
+@media print {.archive {--cv-accent:#24578c;--cv-ink:#152f3d;--cv-muted:#42545d}}
 </style>
 
 <h2 id="education" class="case-anchor">Education</h2>
@@ -46,7 +54,7 @@ redirect_from:
     <h3>Columbia College Chicago</h3>
     <span class="cv-date">Sep 2016 – May 2020</span>
   </div>
-  <div class="cv-detail">Bachelor of Arts in International Arts Management <span style="display:inline-block; font-size:0.96em; opacity:0.85">/ Minor in Video Production</span></div>
+  <div class="cv-detail">Bachelor of Arts in International Arts Management <span style="display:inline-block; font-size:0.96em">/ Minor in Video Production</span></div>
   <div class="cv-detail"><em>Full scholarship through the BISU–CCC dual-degree program</em></div>
 </div>
 
