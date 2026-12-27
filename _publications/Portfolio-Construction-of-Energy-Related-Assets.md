@@ -17,8 +17,14 @@ How does a portfolio of energy stocks change when the goal shifts from minimizin
 We simulated 100,000 portfolios to compare the two strategies. American Electric Power had the largest weight in the minimum-variance portfolio. NextEra Energy had the largest weight in the portfolio with the highest Sharpe ratio.
 
 
+## Research background
+
+This research grew out of the Python for Financial Engineering online project-based learning program at Path Academics (December 2020 – January 2021). During the program, my team analyzed five energy-related equities and explored portfolio allocation. I completed the program with an overall grade of A.
+
 ## My contribution
 
-As a co-author, I participated in literature review, data preparation, R-based simulation and analysis, and manuscript writing. The study reflects collaborative research and my early experience with quantitative methods.
+In the program's final project, I explained and analyzed cumulative stock returns, visualized six-month rolling Sharpe ratios, and presented and interpreted ordinary least squares (OLS) regression results from the Capital Asset Pricing Model (CAPM).
+
+For the subsequent publication, I contributed to the literature review, data preparation, R-based simulation and quantitative analysis, and manuscript writing. The published paper reports equal contributions from all three authors.
 
 [DOI and publisher record](https://doi.org/10.1051/e3sconf/202127501001)

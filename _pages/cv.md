@@ -58,7 +58,7 @@ redirect_from:
   <div class="cv-detail">Bachelor of Economics in Trade Economics</div>
 </div>
 
-## Certificate
+## Certificates & Training
 
 <div class="cv-entry">
   <div class="cv-heading">
@@ -66,6 +66,15 @@ redirect_from:
     <span class="cv-date">Mar 2023 – Aug 2023</span>
   </div>
   <div class="cv-detail">Preparatory Course for Graduate Studies in Computing <span style="display:inline-block; font-size:0.96em; font-weight:600">/ Completed with Distinction</span></div>
+</div>
+
+<div class="cv-entry">
+  <div class="cv-heading">
+    <h3>Path Academics – Python for Financial Engineering</h3>
+    <span class="cv-date">Dec 2020 – Jan 2021</span>
+  </div>
+  <div class="cv-detail">Online Project-Based Learning Program <span style="display:inline-block; font-size:0.96em; font-weight:600">/ Grade A</span></div>
+  <div class="cv-detail">Python programming, financial data analysis, portfolio allocation and statistical modeling.</div>
 </div>
 
 <h2 id="experience" class="case-anchor">Experience</h2>
