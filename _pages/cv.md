@@ -24,18 +24,18 @@ Education
 
 <div style="margin: 0 0 1.1em; line-height: 1.45;">
   <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0.12em 1em;">
-    <h3 style="margin:0; font-size:1em; line-height:1.4;">Beijing International Studies University</h3>
-    <span style="font-size:0.87em; opacity:0.85; white-space:nowrap;">Jun 2021</span>
-  </div>
-  <div style="margin-top:0.18em; font-size:0.94em;">Bachelor of Economics in Trade Economics</div>
-</div>
-
-<div style="margin: 0 0 1.1em; line-height: 1.45;">
-  <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0.12em 1em;">
     <h3 style="margin:0; font-size:1em; line-height:1.4;">Columbia College Chicago</h3>
     <span style="font-size:0.87em; opacity:0.85; white-space:nowrap;">May 2020</span>
   </div>
   <div style="margin-top:0.18em; font-size:0.94em;">Bachelor of Arts in International Arts Management <span style="display:inline-block; font-size:0.96em; opacity:0.85">/ Minor in Video Production</span></div>
+</div>
+
+<div style="margin: 0 0 1.1em; line-height: 1.45;">
+  <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0.12em 1em;">
+    <h3 style="margin:0; font-size:1em; line-height:1.4;">Beijing International Studies University</h3>
+    <span style="font-size:0.87em; opacity:0.85; white-space:nowrap;">May 2020</span>
+  </div>
+  <div style="margin-top:0.18em; font-size:0.94em;">Bachelor of Economics in Trade Economics</div>
 </div>
 
 Certificate
