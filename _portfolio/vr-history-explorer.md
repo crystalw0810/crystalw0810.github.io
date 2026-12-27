@@ -4,26 +4,31 @@ short_title: "VR History Explorer"
 summary: "Explore Beijing Ancient Observatory and the Great Wall through two panoramic puzzles. Watch the CoSpaces prototype and try the clues without a headset."
 excerpt: "How can a detail in a virtual scene become evidence for a historical claim?"
 order: 3
-topics: ["Education", "VR", "Learning design"]
+featured: true
+preview: vr
+evidence: "Two interactive history puzzles and a proposed 45-minute lesson plan."
+topics: ["Learning design", "VR", "Accessibility"]
 inline_slides: vr
 collection: portfolio
 ---
 
+<p class="case-meta">MSTU 5000 · Team prototype and later AI-assisted portfolio adaptation</p>
+
 What can a metal instrument on a rooftop tell us about the people who worked there? In our CoSpaces prototype, high school students explore two sites in China, collect fragments and reconsider their answers when a clue points them elsewhere.
 
-[Jump to the 45-minute lesson plan](#lesson-plan)
+[Jump to the 45-minute lesson plan](#lesson-plan) · [Related venture: VR Explore](/portfolio/vr-explore-venture/)
+
+## Learning design
+
+The two scenes invite learners to observe artifacts and architectural features, distinguish evidence from inference, and reconsider a first answer after receiving a hint. The proposed classroom adaptation uses the same evidence-based goal whether students use the browser experience or printed stills.
+
+<div class="case-evidence"><div><strong>2</strong><span>panoramic puzzles in the team prototype</span></div><div><strong>45 min</strong><span>proposed high-school history lesson</span></div></div>
 
 ## Watch the prototype and try two puzzles
 
 <iframe title="VR History Explorer walkthrough and two interactive puzzles" src="/files/vr/index.html" allow="fullscreen" style="display:block;width:100%;height:900px;border:0;margin:1em 0"></iframe>
 
 [Open the interactive experience in a new tab](/files/vr/index.html){:target="_blank" rel="noopener"}
-
-## Project presentation
-
-{% include vr-slides.html %}
-
-[Presentation PDF](/files/vr/presentation.pdf) · [Full case study (PDF)](/files/vr/VR-History-Explorer.pdf)
 
 <section id="lesson-plan" aria-labelledby="vr-lesson-title" style="scroll-margin-top:6rem">
   <h2 id="vr-lesson-title">Lesson plan for the Great Wall</h2>
@@ -65,6 +70,13 @@ At the observatory, a learner can choose the right answer on a second try. I wan
 
 The original project documents the prototype. The 45-minute lesson adaptation, scoring rubric and pilot study are proposals. We have no student outcome data for this version.
 
-## About the project
+## Origin, contribution and venture connection
 
-I worked with Yiran Ma, Jiayue Li and Zhuoer Chen on this MSTU 5000 project. We used CoSpaces and 360° photographs to build the two scenes. I revisited our paper, scripts and recording with AI assistance to create this portfolio edition, including the browser exercises.
+I worked with Yiran Ma, Jiayue Li and Zhuoer Chen on this MSTU 5000 project. We used CoSpaces and 360° photographs to build the two scenes. I revisited our paper, scripts and recording with AI assistance to create this portfolio edition, including the browser exercises. This course prototype formed an early foundation for my later venture, [VR Explore](/portfolio/vr-explore-venture/). The venture and the team course project are documented separately to distinguish their scope and contributions.
+
+## Project presentation
+
+{% include vr-slides.html %}
+
+[Presentation PDF](/files/vr/presentation.pdf) · [Full case study (PDF)](/files/vr/VR-History-Explorer.pdf)
+

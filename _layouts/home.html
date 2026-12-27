@@ -6,14 +6,14 @@ layout: default
 
 <main id="main" class="home" role="main">
   <section class="home-hero" aria-labelledby="home-title">
-    <img class="home-hero__avatar" src="{{ site.author.avatar | prepend: '/images/' | prepend: base_path }}" alt="Portrait of {{ site.author.name }}" width="128" height="128">
+    <img class="home-hero__avatar" src="{{ site.author.avatar | prepend: '/images/' | prepend: base_path }}" alt="Portrait of {{ site.author.name }}" width="92" height="92">
     <h1 id="home-title" class="home-hero__name">{{ site.author.name }}</h1>
     {% if page.tagline %}<p class="home-hero__tagline">{{ page.tagline }}</p>{% endif %}
     <div class="home-hero__intro">
       {{ content }}
     </div>
     <ul class="home-hero__actions">
-      <li><a class="home-hero__button" href="#projects">See my projects</a></li>
+      <li><a class="home-hero__button" href="#projects">View projects</a></li>
       <li><a class="home-hero__button home-hero__button--ghost" href="{{ base_path }}/cv/">View my CV</a></li>
     </ul>
     <ul class="home-hero__links">
@@ -24,7 +24,7 @@ layout: default
   </section>
 
   <section id="projects" class="home-projects" aria-labelledby="projects-title">
-    <h2 id="projects-title">Projects</h2>
+    <h2 id="projects-title">Selected work</h2>
     {% include project-cards.html %}
   </section>
 </main>

@@ -9,7 +9,9 @@ redirect_from:
 
 {% include base_path %}
 
-[Download CV (PDF)](/files/crystal-wang-cv.pdf)
+<a class="cv-download" href="/files/crystal-wang-cv.pdf">Download CV (PDF)</a>
+
+<nav class="case-nav" aria-label="CV sections"><a href="#education">Education</a><a href="#experience">Experience</a><a href="#selected-projects">Projects</a><a href="#publications">Publications</a><a href="#skills">Skills</a></nav>
 
 <style>
 .cv-entry {margin:0 0 1.1em;line-height:1.45}
@@ -29,8 +31,7 @@ redirect_from:
 @media(max-width:700px){.cv-heading {flex-direction:column;align-items:flex-start;gap:.18em}}
 </style>
 
-Education
-=========
+## Education {#education .case-anchor}
 
 <div class="cv-entry">
   <div class="cv-heading">
@@ -57,8 +58,7 @@ Education
   <div class="cv-detail">Bachelor of Economics in Trade Economics</div>
 </div>
 
-Certificate
-===========
+## Certificate
 
 <div class="cv-entry">
   <div class="cv-heading">
@@ -68,8 +68,7 @@ Certificate
   <div class="cv-detail">Preparatory Course for Graduate Studies in Computing <span style="display:inline-block; font-size:0.96em; font-weight:600">/ Completed with Distinction</span></div>
 </div>
 
-Experience
-==========
+## Experience {#experience .case-anchor}
 
 <div class="cv-entry">
   <div class="cv-heading">
@@ -79,9 +78,10 @@ Experience
   <div class="cv-detail">Professor of Philosophy of Science and Technology, Renmin University of China</div>
   <ul>
     <li>Introduced ChatGPT and Claude to help revise a book on the history of philosophy. Used Professor Liu’s chapter outlines to locate relevant passages and organized excerpts with citations for his review.</li>
-    <li>Researched case studies and drafted speeches and slides for 7–8 public lectures, including talks on the history of technology and the ethics of AI in education. Helped shorten lecture preparation from months to weeks.</li>
+    <li>Researched case studies and drafted speeches and slides for 7–8 public lectures, including talks on the history of technology and the ethics of AI in education. Lecture preparation was reported to shorten from months to weeks (retrospective estimate).</li>
     <li>Taught Professor Liu in person to refine prompts using his own Word documents and PowerPoint slides. He learned to request revisions and check AI responses independently.</li>
   </ul>
+  <a class="cv-section-link" href="/portfolio/ai-assisted-research-workflow/">View research workflow case study</a>
 </div>
 
 <div class="cv-entry">
@@ -91,11 +91,12 @@ Experience
   </div>
   <div class="cv-detail">VR Explore · Educational Technology</div>
   <ul>
-    <li>Co-founded VR Explore to bring historic sites into the classroom through virtual field trips for students who could not visit in person.</li>
+    <li>Co-founded VR Explore, building on the earlier VR History Explorer course prototype, to bring historic sites into the classroom through virtual field trips for students who could not visit in person.</li>
     <li>Led product development from concept to prototype, translating history learning objectives into activities that asked students to examine clues, interpret evidence and revise their answers.</li>
     <li>Worked with teammates to combine historical storytelling, panoramic scenes and feedback from a virtual guide.</li>
     <li>Considered how headset costs, access to school equipment and students’ familiarity with VR could affect classroom use.</li>
   </ul>
+  <a class="cv-section-link" href="/portfolio/vr-explore-venture/">View venture case study</a>
 </div>
 
 <div class="cv-entry">
@@ -105,13 +106,14 @@ Experience
   </div>
   <div class="cv-detail">Tiz EdTech</div>
   <ul>
-    <li>Worked with Shiyao Wei to compare test participation and proficiency at P.S. 183 and across New York City’s District 2, examining differences by grade and economic status.</li>
-    <li>Organized and analyzed social and emotional learning survey data. Used network analysis to explore how learners interacted with activities in an online course.</li>
+    <li>Worked with Shiyao Wei to compare test participation and proficiency at P.S. 183 and across New York City’s District 2, examining differences by grade and economic status in a simulated reporting assignment.</li>
+    <li>Organized and analyzed social and emotional learning survey data.</li>
+    <li>Used network analysis to explore how learners interacted with activities in an online course.</li>
   </ul>
+  <a class="cv-section-link" href="/portfolio/new-york-state-test-results-analysis/">View assessment analysis</a>
 </div>
 
-Selected projects
-=================
+## Selected projects {#selected-projects .case-anchor}
 
 <div class="cv-projects">
   <div class="cv-project">
@@ -140,7 +142,7 @@ Selected projects
       <h3><a href="https://crystalw0810.github.io/portfolio/vr-history-explorer/">VR History Explorer</a></h3>
       <span class="cv-stack">CoSpaces · Learning design</span>
     </div>
-    <p>Worked on a team of four to design two panoramic history puzzles. Learners examine clues at Beijing Ancient Observatory and the Great Wall, then revisit their answers with hints from a virtual guide.</p>
+    <p>Worked on a team of four for the original MSTU 5000 prototype that later informed VR Explore, designing two panoramic history puzzles. Learners examine clues at Beijing Ancient Observatory and the Great Wall, then revisit their answers with hints from a virtual guide.</p>
   </div>
   <div class="cv-project">
     <div class="cv-heading">
@@ -154,20 +156,20 @@ Selected projects
       <h3><a href="https://crystalw0810.github.io/portfolio/mooc-social-network-analysis/">Social Network Analysis of MOOC Participation</a></h3>
       <span class="cv-stack">Python · JavaScript</span>
     </div>
-    <p>Mapped 411,749 actions across 7,047 learners and 97 course activities in an AI-assisted reanalysis. Compared shared audiences and excluded dropout labels after finding 15,116 action IDs without matching labels.</p>
+    <p>Mapped 411,749 actions across 7,047 learners and 97 course activities in an AI-assisted reanalysis of coursework. Compared shared audiences and excluded dropout labels after finding 15,116 action IDs without matching labels.</p>
   </div>
 </div>
 
-Publications
-============
+## Publications {#publications .case-anchor}
 
 Feng, Y., Li, K., & **Wang, Y.** (2021). [Portfolio construction of energy-related assets](/publication/Portfolio-Construction-of-Energy-Related-Assets). *E3S Web of Conferences, 275*, Article 01001. [https://doi.org/10.1051/e3sconf/202127501001](https://doi.org/10.1051/e3sconf/202127501001)
 
-Skills
-======
+## Skills {#skills .case-anchor}
 
-- **Programming and analysis** — Python, R, Java, C++, JavaScript, Shiny, ggplot2
-- **Learning design and media** — Curriculum design, CoSpaces, Adobe Photoshop, Adobe Premiere
+- **Programming** — Python, R, Java, C++, JavaScript
+- **Data analysis** — Exploratory analysis, sensitivity analysis, network analysis, visualizations (Shiny, ggplot2)
+- **AI & software** — AI-assisted development, messaging APIs, prototyping
+- **Learning design & media** — Curriculum design, CoSpaces, Adobe Photoshop, Adobe Premiere
 
 {% for post in site.publications reversed %}
   {% unless post.url contains 'Portfolio-Construction-of-Energy-Related-Assets' %}

@@ -1,33 +1,39 @@
 {% include base_path %}
 {% assign projects = site.portfolio | sort: "order" %}
-{% if include.project_order %}
-  {% assign ordered = "" | split: "," %}
-  {% for project_url in include.project_order %}
-    {% assign matches = projects | where: "url", project_url %}
-    {% assign ordered = ordered | concat: matches %}
-  {% endfor %}
-  {% for project in projects %}
-    {% unless include.project_order contains project.url %}
-      {% assign ordered = ordered | push: project %}
-    {% endunless %}
-  {% endfor %}
-  {% assign projects = ordered %}
-{% endif %}
-<ul class="project-grid">
-  {% for p in projects %}
-  <li class="project-card{% if page.url != '/' and p.inline_slides == 'ps183' %} project-card--ps183{% elsif page.url != '/' and p.inline_slides == 'mooc' %} project-card--mooc{% elsif page.url != '/' and p.inline_slides == 'vr' %} project-card--vr{% endif %}">
-    <h3 class="project-card__title"><a href="{{ base_path }}{{ p.url }}">{{ p.short_title | default: p.title }}</a></h3>
-    {% if p.topics %}
-    <ul class="project-card__tags">
-      {% for t in p.topics %}<li>{{ t }}</li>{% endfor %}
-    </ul>
-    {% endif %}
-    <p class="project-card__summary">{{ p.summary }}</p>
-    {% if page.url != '/' and p.inline_slides == 'ps183' %}{% include ps183-slides.html %}{% elsif page.url != '/' and p.inline_slides == 'mooc' %}{% include mooc-slides.html %}{% elsif page.url != '/' and p.inline_slides == 'vr' %}{% include vr-slides.html %}{% endif %}
-    <p class="project-card__links">
-      <a href="{{ base_path }}{{ p.url }}">Read more</a>
-      {% if p.code %}<a href="{{ p.code }}">Code on GitHub</a>{% endif %}
-    </p>
-  </li>
-  {% endfor %}
-</ul>
+{% assign featured = projects | where: "featured", true %}
+{% assign research = projects | where_exp: "p", "p.featured != true" | where_exp: "p", "p.supporting != true" %}
+{% assign supporting = projects | where: "supporting", true %}
+{% for group in (1..3) %}
+  {% if group == 1 %}
+    {% assign collection = featured %}
+  {% elsif group == 2 %}
+    {% assign collection = research %}
+    <h2 class="project-group-title">Research &amp; learning design</h2>
+  {% else %}
+    {% assign collection = supporting %}
+    <h2 class="project-group-title">Additional technical projects</h2>
+  {% endif %}
+  <ul class="project-grid{% if group == 1 %} project-grid--featured{% elsif group == 3 %} project-grid--supporting{% endif %}">
+    {% for p in collection %}
+    <li class="project-card">
+      {% if group != 3 %}
+        {% include project-preview.html project=p %}
+      {% endif %}
+      <div class="project-card__body">
+        <h3 class="project-card__title"><a href="{{ base_path }}{{ p.url }}">{{ p.short_title | default: p.title }}</a></h3>
+        {% if p.topics %}
+        <ul class="project-card__tags">
+          {% for t in p.topics %}<li>{{ t }}</li>{% endfor %}
+        </ul>
+        {% endif %}
+        <p class="project-card__summary">{{ p.summary }}</p>
+        {% if p.evidence %}<p class="project-card__evidence">{{ p.evidence }}</p>{% endif %}
+        <p class="project-card__links">
+          <a href="{{ base_path }}{{ p.url }}">View case study<span class="sr-only">: {{ p.short_title | default: p.title }}</span></a>
+          {% if p.code %}<a href="{{ p.code }}">GitHub<span class="sr-only">: {{ p.short_title | default: p.title }}</span></a>{% endif %}
+        </p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+{% endfor %}

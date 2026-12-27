@@ -15,3 +15,10 @@ Yifei Feng, Kexin Li, and **Yingxuan Wang**
 How does a portfolio of energy stocks change when the goal shifts from minimizing volatility to maximizing risk-adjusted returns?
 
 We simulated 100,000 portfolios to compare the two strategies. American Electric Power had the largest weight in the minimum-variance portfolio. NextEra Energy had the largest weight in the portfolio with the highest Sharpe ratio.
+
+
+## My contribution
+
+As a co-author, I participated in literature review, data preparation, R-based simulation and analysis, and manuscript writing. The study reflects collaborative research and my early experience with quantitative methods.
+
+[DOI and publisher record](https://doi.org/10.1051/e3sconf/202127501001)

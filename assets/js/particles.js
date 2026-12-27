@@ -12,17 +12,18 @@
   var coarse = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
   var touchOnly = coarse || (navigator.maxTouchPoints > 0 && !(window.matchMedia && window.matchMedia('(pointer: fine)').matches));
   var finePointer = !touchOnly;
-  var hoverOK = !reduce && finePointer;
+  var hoverOK = false;
 
+  if (reduce) return;
   particlesJS('particles-js', {
     particles: {
-      number: { value: small ? 40 : 80, density: { enable: true, value_area: 800 } },
+      number: { value: small ? 20 : 45, density: { enable: true, value_area: 800 } },
       color: { value: '#faf5f5' },
       shape: { type: 'circle', stroke: { width: 0, color: '#000000' } },
-      opacity: { value: 0.5, random: false },
-      size: { value: 3, random: true },
-      line_linked: { enable: true, distance: 150, color: '#ffffff', opacity: 0.4, width: 1 },
-      move: { enable: !reduce, speed: 3, direction: 'none', random: false, straight: false, out_mode: 'out', bounce: false }
+      opacity: { value: 0.22, random: false },
+      size: { value: 2, random: true },
+      line_linked: { enable: true, distance: 150, color: '#ffffff', opacity: 0.12, width: 1 },
+      move: { enable: !reduce, speed: 0.8, direction: 'none', random: false, straight: false, out_mode: 'out', bounce: false }
     },
     interactivity: {
       // 'window' so the mouse is tracked across the whole page even though the canvas ignores pointer events

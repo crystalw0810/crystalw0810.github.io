@@ -1,42 +1,78 @@
 ---
-title: "AI Chat Bridge: reaching AI through the app people already use"
+title: "AI Chat Bridge"
 short_title: "AI Chat Bridge"
-summary: "Lets people who can't or won't install new apps, such as older adults, non-English speakers, and low-tech-confidence users, talk to an AI assistant from the chat app they already use."
-excerpt: "An open-source tool that lets people who can't or won't install new apps, such as older adults, people who read mostly in another language, and low-tech-confidence users, talk to an AI assistant from the chat app they already use every day."
-order: 2
-topics: ["Accessibility", "AI assistants", "Node.js", "Privacy by design"]
+summary: "A messaging bridge for people who face language, interface or technical barriers to using AI directly."
+excerpt: "Reaching AI through the messaging apps people already use."
+order: 1
+featured: true
+preview: bridge
+topics: ["Human-centered AI", "Accessibility", "Node.js"]
+evidence: "Configured for a humanities scholar's document workflow in WeChat; automated memory-isolation test."
 code: "https://github.com/crystalw0810/ai-chat-bridge"
 collection: portfolio
 ---
 
-**Code:** [github.com/crystalw0810/ai-chat-bridge](https://github.com/crystalw0810/ai-chat-bridge)  
-**Stack:** Node.js, WeChat / WeCom / Discord bot APIs, webhooks  
-**Built with AI assistance**
+<p class="case-meta">Product design &amp; AI-assisted software development · Open-source messaging bridge</p>
 
-## The problem
+How can we make useful AI assistance accessible without asking people to learn another app? AI Chat Bridge connects an AI assistant backend to familiar messaging platforms, so people can ask questions, translate text or request document edits within an existing conversation.
 
-AI assistants can help with exactly the things that are hardest for some people: reading an unfamiliar letter, filling in a form, translating a message, understanding a medical instruction. But the people who could benefit most are often the ones least likely to use them. Most AI tools ask users to install a new app, create an account, navigate English-language menus, and type long prompts. For an older adult or someone who is not confident with technology, each of those steps is a reason to give up.
+[GitHub repository]({{ page.code }}) · [Design documentation]({{ page.code }}/blob/main/docs/accessibility-design.md) · [Privacy design and limitations]({{ page.code }}/blob/main/docs/privacy-design.md)
 
-## The idea
+## User context
 
-Instead of asking people to come to the AI, bring the AI to them. The assistant appears as a contact inside a chat app the person already uses daily. They send a text, a voice message, a photo, or a file, exactly as they would to a family member, and get an answer in the same conversation.
+During my [research assistantship with Professor Dachun Liu](/portfolio/ai-assisted-research-workflow/), I helped introduce AI into manuscript revision, research and presentation preparation. After the assistantship, I configured the bridge for Professor Liu so he could send documents and request edits in WeChat.
 
-## What I designed
+This experience informed a broader design question: how might AI adoption change if people could use their existing digital habits? I designed the bridge for people who may be older, prefer a language other than English, or lack confidence with unfamiliar interfaces. The faculty workflow is a real use case; broader accessibility outcomes remain to be evaluated.
 
-- **No new app and no sign-up for the person.** Setup is one QR-code scan, done together on a call with a helper such as a family member, caregiver, or teacher.
-- **Their language.** The system is language-neutral. Any wording the tool adds by itself is configurable, and the assistant's language and tone are set per person.
-- **Voice instead of typing.** Voice messages arrive as the transcript the chat app already produced.
-- **Gentle failure.** If a reply can't be delivered right away, it is saved and delivered with a short note on the person's next message, rather than disappearing. Long answers get a "still working on it" message instead of silence.
-- **Privacy by default.** Every person has their own account, private conversation, and private memory. The tool only listens to people on an explicit allowlist and refuses to start if the list is empty.
+## Product decisions
 
-## How it works
+<div class="case-table" role="region" aria-label="User barriers and design responses" tabindex="0">
+<table>
+  <thead><tr><th>User barrier</th><th>Design response</th></tr></thead>
+  <tbody>
+    <tr><td>Installing another app or creating another account</td><td>Helper-assisted QR setup in a familiar chat app</td></tr>
+    <tr><td>Typing long prompts or navigating English menus</td><td>Configurable language and tone; WeChat voice transcripts</td></tr>
+    <tr><td>Uncertainty when the assistant stops responding</td><td>Progress notices, reply queues and connection recovery</td></tr>
+    <tr><td>Sharing a machine with other users</td><td>Explicit allowlists, separate conversation state and example per-person memory</td></tr>
+  </tbody>
+</table>
+</div>
 
-A small bridge program for each chat platform stays connected and forwards each allowed message to an assistant backend. The backend answers through reply helpers that can send text, images, and files. A supervisor restarts any bridge that stops or silently loses its connection. The repository includes a minimal example backend that keeps a separate memory file per person, and an automated test that checks two people's memories stay separate.
+## System architecture
 
-## What I learned and what is next
+<figure class="case-figure">
+  <div class="project-preview project-preview--diagram" role="img" aria-label="A familiar chat app sends messages to a Node.js bridge; the bridge calls an assistant backend, then delivers replies via platform helpers.">
+    <span class="preview-node">WeChat / WeCom / Discord</span><span aria-hidden="true" class="preview-arrow">⇄</span>
+    <span class="preview-node preview-node--accent">Node.js bridge</span><span aria-hidden="true" class="preview-arrow">⇄</span>
+    <span class="preview-node">Assistant backend</span>
+  </div>
+  <figcaption>System schematic, not a screenshot. The bridge is model-agnostic; it does not contain an AI model.</figcaption>
+</figure>
 
-- Accessibility here is mostly about removing steps, not adding features. The most important design decision was where the assistant lives, not what it can do.
-- The riskiest assumptions are human ones: whether people notice a delayed reply, whether voice transcripts are accurate for different accents and dialects, and whether people understand what the assistant can and can't do. The next step is usability testing with the people this is meant for.
-- I want to add plain-language, translated onboarding material for the people being helped, and a clear explanation of what is stored and who can see it.
+A platform-specific process turns allowed messages into JSON events and delivers them to a configurable backend over an authenticated webhook. Reply helpers return text, images or files to the chat platform. A supervisor restarts disconnected processes, and delayed WeChat replies are queued when the platform's reply window is unavailable.
 
-*Designed and directed by me; implemented with AI coding assistance.*
+I defined the product requirements, directed the implementation with AI coding assistance, and documented the user-facing design and technical trade-offs.
+
+## Testing and limitations
+
+The public repository includes an automated test of message plumbing and memory separation between two users. The platform connections have been exercised manually; the cleaned-up public copy has not been re-run against live chat accounts. WeChat support depends on a changing, non-public protocol and is not an official Tencent product.
+
+The allowlist, per-user state and owner-only file permissions help limit exposure, but they do not guarantee privacy: local attachments and logs are not encrypted at rest, and setup choices affect access. See the repository's [technical limitations]({{ page.code }}#limitations).
+
+## How I would evaluate the design
+
+<div class="case-table" role="region" aria-label="Proposed usability evaluation" tabindex="0">
+<table>
+  <thead><tr><th>Question</th><th>Proposed measure</th></tr></thead>
+  <tbody>
+    <tr><td>Can people use AI independently?</td><td>Task completion and requests for help</td></tr>
+    <tr><td>Does the familiar interface reduce friction?</td><td>Time on a comparable task and onboarding completion</td></tr>
+    <tr><td>Are the responses useful and reliable?</td><td>Document-edit quality, source accuracy and error recognition</td></tr>
+    <tr><td>Do different users benefit equally?</td><td>Usability and failure patterns by language and prior technical experience</td></tr>
+  </tbody>
+</table>
+</div>
+
+These are proposed measures, not study results. A future study would compare AI access through different interfaces and investigate the trade-off between ease of use, independent judgment and verification effort.
+
+[Related case: AI-Assisted Research Workflow](/portfolio/ai-assisted-research-workflow/).

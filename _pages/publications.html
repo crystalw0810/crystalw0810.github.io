@@ -11,26 +11,17 @@ author_profile: true
 
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<h2>Conference Papers</h2>
+<hr />
+{% for post in site.publications reversed %}
+  <article class="archive__item">
+    <h3 class="archive__item-title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
+    <p class="case-meta">{{ post.venue }} · {{ post.date | date: "%Y" }}</p>
+    {{ post.excerpt | markdownify }}
+    {% if post.url contains 'Portfolio-Construction-of-Energy-Related-Assets' %}
+    <p><strong>My contribution:</strong> literature review, data preparation, R-based simulation and analysis, and manuscript writing as a co-author.</p>
+    <p class="case-links"><a href="https://doi.org/10.1051/e3sconf/202127501001">DOI / publisher</a> <a href="{{ base_path }}{{ post.url }}">Research summary</a> <a href="{{ post.paperurl }}">Paper (PDF)</a></p>
+    {% endif %}
+    <p class="case-meta">{{ post.citation }}</p>
+  </article>
+{% endfor %}

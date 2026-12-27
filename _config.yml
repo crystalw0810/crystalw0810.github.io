@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Crystal Wang"
 title_separator          : "-"
 name                     : &name "Crystal Wang"
-description              : &description "Crystal Wang builds accessible AI tools for learning and everyday life and uses education data to study who benefits."
+description              : &description "Yingxuan (Crystal) Wang explores human-centered AI, educational data and learning experience design."
 url                      : https://crystalw0810.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "crystalw0810/crystalw0810.github.io"
@@ -22,9 +22,9 @@ repository               : "crystalw0810/crystalw0810.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Crystal Wang"
+  name             : "Yingxuan (Crystal) Wang"
   pronouns         : # example: "she/her"  
-  bio              : "Education Technology | AI Accessibility | Data Science | Product Development"
+  bio              : "Human-centered AI · Educational data · Learning design"
   location         : "Santa Clara, CA"
   employer         : null
   uri              : # URL

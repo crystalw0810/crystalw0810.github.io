@@ -1,0 +1,30 @@
+{% assign p = include.project %}
+{% case p.preview %}
+  {% when 'bridge' %}
+    <div class="project-preview project-preview--diagram" role="img" aria-label="Architecture: familiar messaging app, AI Chat Bridge, assistant backend">
+      <span class="preview-node">Familiar messaging app</span><span aria-hidden="true" class="preview-arrow">⇄</span>
+      <span class="preview-node preview-node--accent">Chat Bridge</span><span aria-hidden="true" class="preview-arrow">⇄</span>
+      <span class="preview-node">AI assistant</span>
+    </div>
+  {% when 'assessment' %}
+    <div class="project-preview project-preview--metrics" aria-label="2021 English language arts test participation: P.S. 183, 75.4 percent; District 2, 48.0 percent">
+      <span class="preview-caption">2021 ELA test participation</span>
+      <div class="preview-bar"><span>P.S. 183</span><span>75.4%</span><div><i style="width:75.4%"></i></div></div>
+      <div class="preview-bar preview-bar--muted"><span>District 2</span><span>48.0%</span><div><i style="width:48%"></i></div></div>
+    </div>
+  {% when 'workflow' %}
+    <div class="project-preview project-preview--diagram" role="img" aria-label="Research workflow: chapter outline, AI-assisted source search, professor review">
+      <span class="preview-node">Research question</span><span aria-hidden="true" class="preview-arrow">→</span>
+      <span class="preview-node preview-node--accent">AI-assisted search</span><span aria-hidden="true" class="preview-arrow">→</span>
+      <span class="preview-node">Scholar review</span>
+    </div>
+  {% when 'mooc' %}
+    <div class="project-preview project-preview--metrics">
+      <span class="preview-caption">Activity 21 · same activity, different measures</span>
+      <div class="preview-ranks"><div><strong>3rd</strong><span>by action count</span></div><div><strong>27th</strong><span>by unique learners</span></div></div>
+    </div>
+  {% when 'vr' %}
+    <div class="project-preview project-preview--image"><img src="{{ site.baseurl }}/files/vr/observatory.jpg" alt="Panoramic scene of the Beijing Ancient Observatory used in VR History Explorer" loading="lazy"></div>
+  {% when 'venture' %}
+    <div class="project-preview project-preview--image"><img src="{{ site.baseurl }}/files/vr/wall.jpg" alt="Great Wall scene from the course prototype that informed VR Explore" loading="lazy"></div>
+{% endcase %}
