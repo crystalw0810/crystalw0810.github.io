@@ -2,12 +2,14 @@
 permalink: /
 layout: home
 tagline: "Building accessible AI tools for learning and everyday life."
-description: "Crystal Wang's portfolio: accessible AI tools for older adults, non-English speakers, and people who are not confident with new apps."
+description: "Crystal Wang builds accessible AI tools for learning and everyday life and uses education data to study who benefits."
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I have a background in art management and international education, with experience in data and IT. Through graduate study, I want to combine data science and software development to build learning tools and evaluate how well they serve people with different needs.
+I build learning tools and use data to study who benefits from them. My background in arts management and international education shapes the questions I ask about language, access and the design of educational technology.
 
-My work explores how AI can expand access to learning and knowledge, particularly for people facing linguistic, technological, or resource barriers. By combining human-centered design with data analysis, I aim to build tools that fit naturally into how people learn and work.
+While helping a philosophy professor use AI to review manuscripts, I saw how much the interface mattered. That experience inspired [AI Chat Bridge](/portfolio/ai-chat-bridge/), which lets people ask questions and request edits inside familiar messaging apps.
+
+My [analysis of New York State test results](/portfolio/new-york-state-test-results-analysis/) explores a related question about measurement. When participation differs across schools, whose learning do the reported scores represent?

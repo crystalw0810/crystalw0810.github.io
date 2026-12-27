@@ -5,7 +5,13 @@ category: conferences
 permalink: /publication/Portfolio-Construction-of-Energy-Related-Assets
 date: 2021-01-01
 paperurl: 'https://www.e3s-conferences.org/articles/e3sconf/pdf/2021/51/e3sconf_eilcd2021_01001.pdf'
+venue: "E3S Web of Conferences"
+excerpt: "Yifei Feng, Kexin Li, and **Yingxuan Wang** used 100,000 Monte Carlo simulations to compare two approaches to allocating investments across energy companies."
+citation: 'Feng, Y., Li, K., &amp; <strong>Wang, Y.</strong> (2021). Portfolio construction of energy-related assets. <em>E3S Web of Conferences, 275</em>, Article 01001. <a href="https://doi.org/10.1051/e3sconf/202127501001">https://doi.org/10.1051/e3sconf/202127501001</a>'
 ---
 
-Portfolio construction is one of the most fatal issues of modern finance, which can effectively gain returns or reduce risks. This study constructs portfolios in energy-related assets. Specifically, the Monte Carlo
-simulations are carried out for a hundred thousand times in order to discover the efficient frontier and find the minimum variance and the maximum sharp ratio portfolio. According to the simulations, the American Electric Power possesses the largest share in minimum variance portfolio, while NextEra Energy for sharp ratio method. The results may benefit certain investor in financial markets and shed lights to focus more on portfolio allocation during constructing
+Yifei Feng, Kexin Li, and **Yingxuan Wang**
+
+How does a portfolio of energy stocks change when the goal shifts from minimizing volatility to maximizing risk-adjusted returns?
+
+We simulated 100,000 portfolios to compare the two strategies. American Electric Power had the largest weight in the minimum-variance portfolio. NextEra Energy had the largest weight in the portfolio with the highest Sharpe ratio.

@@ -161,7 +161,7 @@ Selected projects
 Publications
 ============
 
-Feng, Y., Li, K., & **Wang, Y.** (2021). [Portfolio construction of energy-related assets](/publication/Portfolio-Construction-of-Energy-Related-Assets). *E3S Web of Conferences, 275*, 01001. [DOI](https://doi.org/10.1051/e3sconf/202127501001)
+Feng, Y., Li, K., & **Wang, Y.** (2021). [Portfolio construction of energy-related assets](/publication/Portfolio-Construction-of-Energy-Related-Assets). *E3S Web of Conferences, 275*, Article 01001. [https://doi.org/10.1051/e3sconf/202127501001](https://doi.org/10.1051/e3sconf/202127501001)
 
 Skills
 ======
