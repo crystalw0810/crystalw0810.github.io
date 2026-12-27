@@ -9,6 +9,7 @@ layout: default
     <img class="home-hero__avatar" src="{{ site.author.avatar | prepend: '/images/' | prepend: base_path }}" alt="Portrait of {{ site.author.name }}" width="92" height="92">
     <h1 id="home-title" class="home-hero__name">{{ site.author.name }}</h1>
     {% if page.tagline %}<p class="home-hero__tagline">{{ page.tagline }}</p>{% endif %}
+    {% if site.author.email %}<p class="home-hero__email"><a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a></p>{% endif %}
     <div class="home-hero__intro">
       {{ content }}
     </div>
@@ -19,7 +20,6 @@ layout: default
     <ul class="home-hero__links">
       {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>{% endif %}
       {% if site.author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a></li>{% endif %}
-      {% if site.author.email %}<li><a href="mailto:{{ site.author.email }}">Email</a></li>{% endif %}
     </ul>
   </section>
 

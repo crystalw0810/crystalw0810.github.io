@@ -412,3 +412,10 @@ input, textarea, select {
   .project-card--primary {margin-bottom:1.2em;}
   .project-group-title {margin:1.5em 0 .9em;}
 }
+
+/* Clearly visible contact address, with wrapping on narrow sidebars and screens. */
+.home-hero__email {margin:0 0 1em;font-size:.94em;font-weight:600;text-align:center;max-width:100%;overflow-wrap:anywhere;}
+.home-hero__email a,.author__email a {color:#9cc6ff;text-decoration:underline;text-underline-offset:.2em;}
+.author__email {margin:.35em 0 .75em;font-size:.79em;line-height:1.45;max-width:100%;white-space:normal;overflow-wrap:anywhere;word-break:break-word;}
+.site-footer__email {overflow-wrap:anywhere;word-break:break-word;}
+@media(max-width:699px) {.home-hero__email {font-size:.92em;margin-bottom:.8em;}}
