@@ -113,6 +113,19 @@ redirect_from:
   <a class="cv-section-link" href="/portfolio/new-york-state-test-results-analysis/">View assessment analysis</a>
 </div>
 
+<div class="cv-entry">
+  <div class="cv-heading">
+    <h3>Curriculum Designer</h3>
+    <span class="cv-date">Sep 2021 – Dec 2021</span>
+  </div>
+  <div class="cv-detail">The Human Rights Educational Center and the Ecovillage · Remote</div>
+  <ul>
+    <li>Developed a curriculum and syllabus introducing students to scholarship in education and student affairs.</li>
+    <li>Designed and evaluated assignments to assess students’ understanding of the coursework.</li>
+    <li>Guided students in selecting appropriate research topics and developing their research projects.</li>
+  </ul>
+</div>
+
 <h2 id="selected-projects" class="case-anchor">Selected projects</h2>
 
 <div class="cv-projects">
