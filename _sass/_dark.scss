@@ -340,9 +340,9 @@ input, textarea, select {
 .case-evidence span {display:block; font-size:.81em; line-height:1.45; margin-top:.25em; color:#e8e8e8;}
 .case-meta a {color:#9cc6ff;}
 .case-note {border-left:3px solid #9cc6ff; padding:.65em .9em; background:#151c25; border-radius:0 5px 5px 0; font-size:.91em; margin:1em 0;}
-.case-figure {border:1px solid #4b5e74; border-radius:7px; margin:1.1em 0; overflow:hidden; background:#121922;}
-.case-figure .project-preview {min-height:145px;height:auto;padding:1.2em .8em;}
-.case-figure figcaption {font-size:.8em;color:#b9c0c7;padding:.7em 1em;line-height:1.45;}
+.case-figure {display:block; border:1px solid #4b5e74; border-radius:7px; margin:1.1em 0; overflow:hidden; background:#121922;}
+.case-figure .project-preview {width:100%;min-height:145px;height:auto;padding:1.2em .8em;}
+.case-figure figcaption {display:block;font-family:inherit;font-size:.8em;color:#b9c0c7;padding:.7em 1em;line-height:1.45;}
 .case-links {display:flex;flex-wrap:wrap;gap:.5em 1em;font-size:.9em;}
 .case-links a {color:#9cc6ff;}
 .case-nav {display:flex;flex-wrap:wrap;gap:.35em 1em;margin:.75em 0 1.2em;font-size:.82em;}

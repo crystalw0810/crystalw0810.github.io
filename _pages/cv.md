@@ -31,7 +31,7 @@ redirect_from:
 @media(max-width:700px){.cv-heading {flex-direction:column;align-items:flex-start;gap:.18em}}
 </style>
 
-## Education {#education .case-anchor}
+<h2 id="education" class="case-anchor">Education</h2>
 
 <div class="cv-entry">
   <div class="cv-heading">
@@ -68,7 +68,7 @@ redirect_from:
   <div class="cv-detail">Preparatory Course for Graduate Studies in Computing <span style="display:inline-block; font-size:0.96em; font-weight:600">/ Completed with Distinction</span></div>
 </div>
 
-## Experience {#experience .case-anchor}
+<h2 id="experience" class="case-anchor">Experience</h2>
 
 <div class="cv-entry">
   <div class="cv-heading">
@@ -113,7 +113,7 @@ redirect_from:
   <a class="cv-section-link" href="/portfolio/new-york-state-test-results-analysis/">View assessment analysis</a>
 </div>
 
-## Selected projects {#selected-projects .case-anchor}
+<h2 id="selected-projects" class="case-anchor">Selected projects</h2>
 
 <div class="cv-projects">
   <div class="cv-project">
@@ -160,11 +160,11 @@ redirect_from:
   </div>
 </div>
 
-## Publications {#publications .case-anchor}
+<h2 id="publications" class="case-anchor">Publications</h2>
 
 Feng, Y., Li, K., & **Wang, Y.** (2021). [Portfolio construction of energy-related assets](/publication/Portfolio-Construction-of-Energy-Related-Assets). *E3S Web of Conferences, 275*, Article 01001. [https://doi.org/10.1051/e3sconf/202127501001](https://doi.org/10.1051/e3sconf/202127501001)
 
-## Skills {#skills .case-anchor}
+<h2 id="skills" class="case-anchor">Skills</h2>
 
 - **Programming** — Python, R, Java, C++, JavaScript
 - **Data analysis** — Exploratory analysis, sensitivity analysis, network analysis, visualizations (Shiny, ggplot2)
