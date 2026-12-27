@@ -3,7 +3,7 @@ title: "Portfolio Construction of Energy-Related Assets"
 collection: publications
 category: conferences
 permalink: /publication/Portfolio-Construction-of-Energy-Related-Assets
-date: 2021-01-01
+date: 2021-06-21
 paperurl: 'https://www.e3s-conferences.org/articles/e3sconf/pdf/2021/51/e3sconf_eilcd2021_01001.pdf'
 venue: "E3S Web of Conferences"
 excerpt: "Yifei Feng, Kexin Li, and **Yingxuan Wang** used 100,000 Monte Carlo simulations to compare two approaches to allocating investments across energy companies."
