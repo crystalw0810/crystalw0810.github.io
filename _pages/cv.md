@@ -11,28 +11,43 @@ redirect_from:
 
 [Download CV (PDF)](/files/crystal-wang-cv.pdf)
 
-Education and Training
-======================
+Education
+=========
 
-### NYU Tandon School of Engineering  
-*Aug 2023*
+<div style="margin: 0 0 1.1em; line-height: 1.45;">
+  <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0.12em 1em;">
+    <h3 style="margin:0; font-size:1em; line-height:1.4;">Teachers College, Columbia University</h3>
+    <span style="font-size:0.87em; opacity:0.85; white-space:nowrap;">Sep 2021 – Dec 2022</span>
+  </div>
+  <div style="margin-top:0.18em; font-size:0.94em;">Graduate coursework in International Educational Development</div>
+</div>
 
-Preparatory Course for Graduate Studies in Computing · Completed with Distinction
+<div style="margin: 0 0 1.1em; line-height: 1.45;">
+  <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0.12em 1em;">
+    <h3 style="margin:0; font-size:1em; line-height:1.4;">Beijing International Studies University</h3>
+    <span style="font-size:0.87em; opacity:0.85; white-space:nowrap;">Jun 2021</span>
+  </div>
+  <div style="margin-top:0.18em; font-size:0.94em;">Bachelor of Economics in Trade Economics</div>
+</div>
 
-### Teachers College, Columbia University  
-*Sep 2021 – Dec 2022*
+<div style="margin: 0 0 1.1em; line-height: 1.45;">
+  <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0.12em 1em;">
+    <h3 style="margin:0; font-size:1em; line-height:1.4;">Columbia College Chicago</h3>
+    <span style="font-size:0.87em; opacity:0.85; white-space:nowrap;">May 2020</span>
+  </div>
+  <div style="margin-top:0.18em; font-size:0.94em;">Bachelor of Arts in International Arts Management <span style="display:inline-block; font-size:0.96em; opacity:0.85">/ Minor in Video Production</span></div>
+</div>
 
-Graduate coursework in International Educational Development
+Certificate
+===========
 
-### Beijing International Studies University  
-*Jun 2021*
-
-Bachelor of Economics in Trade Economics
-
-### Columbia College Chicago  
-*May 2020*
-
-Bachelor of Arts in International Arts Management · Minor in Video Production
+<div style="margin: 0 0 1.1em; line-height: 1.45;">
+  <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0.12em 1em;">
+    <h3 style="margin:0; font-size:1em; line-height:1.4;">NYU Tandon School of Engineering</h3>
+    <span style="font-size:0.87em; opacity:0.85; white-space:nowrap;">Aug 2023</span>
+  </div>
+  <div style="margin-top:0.18em; font-size:0.94em;">Preparatory Course for Graduate Studies in Computing <span style="display:inline-block; font-size:0.96em; font-weight:600">/ Completed with Distinction</span></div>
+</div>
 
 Experience
 ==========
