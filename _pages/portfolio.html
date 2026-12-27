@@ -3,6 +3,26 @@ layout: wide
 title: "Portfolio"
 lead: "Projects focused on making AI and technology usable by more people."
 permalink: /portfolio/
+project_order:
+  - /portfolio/ai-chat-bridge/
+  - /portfolio/family-home-vpn-guide/
+  - /portfolio/shiny-investment/
+  - /portfolio/vr-history-explorer/
+  - /portfolio/new-york-state-test-results-analysis/
+  - /portfolio/mooc-social-network-analysis/
 ---
 
-{% include project-cards.html %}
+<style>
+@media (min-width:700px) {
+  .portfolio-list .project-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .portfolio-list .project-card {min-width:0}
+  .portfolio-list .project-card:not([class*="project-card--"]) {display:flex;flex-direction:column}
+  .portfolio-list .project-card__links {margin-top:auto}
+}
+@media (min-width:700px) and (max-width:959px) {
+  .portfolio-list .project-grid {grid-template-columns:1fr}
+}
+</style>
+<div class="portfolio-list">
+  {% include project-cards.html project_order=page.project_order %}
+</div>

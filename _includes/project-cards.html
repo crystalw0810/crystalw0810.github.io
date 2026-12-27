@@ -1,5 +1,18 @@
 {% include base_path %}
 {% assign projects = site.portfolio | sort: "order" %}
+{% if include.project_order %}
+  {% assign ordered = "" | split: "," %}
+  {% for project_url in include.project_order %}
+    {% assign matches = projects | where: "url", project_url %}
+    {% assign ordered = ordered | concat: matches %}
+  {% endfor %}
+  {% for project in projects %}
+    {% unless include.project_order contains project.url %}
+      {% assign ordered = ordered | push: project %}
+    {% endunless %}
+  {% endfor %}
+  {% assign projects = ordered %}
+{% endif %}
 <ul class="project-grid">
   {% for p in projects %}
   <li class="project-card{% if page.url != '/' and p.inline_slides == 'ps183' %} project-card--ps183{% elsif page.url != '/' and p.inline_slides == 'mooc' %} project-card--mooc{% elsif page.url != '/' and p.inline_slides == 'vr' %} project-card--vr{% endif %}">
