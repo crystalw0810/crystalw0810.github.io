@@ -59,50 +59,52 @@ Experience
 - Researched case studies and drafted speeches and slides for 7–8 public lectures, including talks on the history of technology and the ethics of AI in education. Helped shorten lecture preparation from months to weeks.
 - Taught Professor Liu in person to refine prompts using his own Word documents and PowerPoint slides. He learned to request revisions and check AI responses independently.
 
+### Co-Founder & Product Lead  
+*VR Explore · Educational Technology*
+
+- Co-founded VR Explore to bring historic sites into the classroom through virtual field trips for students who could not visit in person.
+- Led product development from concept to prototype, translating history learning objectives into activities that asked students to examine clues, interpret evidence and revise their answers.
+- Worked with teammates to combine historical storytelling, panoramic scenes and feedback from a virtual guide.
+- Considered how headset costs, access to school equipment and students’ familiarity with VR could affect classroom use.
+
 ### Education Data Analyst Intern  
 *Tiz EdTech · Mar 2022 – May 2022*
 
 - Worked with Shiyao Wei to compare test participation and proficiency at P.S. 183 and across New York City’s District 2, examining differences by grade and economic status.
 - Organized and analyzed social and emotional learning survey data. Used network analysis to explore how learners interacted with activities in an online course.
 
-### Curriculum Designer  
-*The Human Rights Educational Center and the Ecovillage · Remote · Sep 2021 – Dec 2021*
-
-- Developed a curriculum and syllabus introducing students to scholarships in education and student affairs.
-- Guided students in choosing research topics and designed and evaluated assignments to assess their understanding of the coursework.
-
 Selected projects
 =================
-
-### [New York State Test Results Analysis](https://crystalw0810.github.io/portfolio/new-york-state-test-results-analysis/)  
-*Python · JavaScript*
-
-Built an AI-assisted reanalysis of test participation at P.S. 183 and in District 2. The interactive report shows how missing scores could affect comparisons when 75.4% of students at the school and 48.0% across the district took the 2021 English exam.
 
 ### [AI Chat Bridge](https://crystalw0810.github.io/portfolio/ai-chat-bridge/)  
 *Node.js · Messaging APIs*
 
 Designed an AI assistant that works inside familiar chat apps. Directed development with AI coding tools, including guided setup, voice input and separate conversation histories for each user. After my research assistantship, I configured the assistant for Professor Liu so he could send documents and request edits directly in WeChat.
 
-### [VR History Explorer](https://crystalw0810.github.io/portfolio/vr-history-explorer/)  
-*CoSpaces · Learning design*
-
-Worked on a team of four to design two panoramic history puzzles. Learners examine clues at Beijing Ancient Observatory and the Great Wall, then revisit their answers with hints from a virtual guide.
-
 ### [Family Home VPN Guide](https://crystalw0810.github.io/portfolio/family-home-vpn-guide/)  
 *Raspberry Pi*
 
 Wrote setup instructions with verification steps and troubleshooting guidance for families configuring a private VPN gateway.
 
-### [Social Network Analysis of MOOC Participation](https://crystalw0810.github.io/portfolio/mooc-social-network-analysis/)  
-*Python · JavaScript*
-
-Mapped 411,749 actions across 7,047 learners and 97 course activities in an AI-assisted reanalysis. Compared shared audiences and excluded dropout labels after finding 15,116 action IDs without matching labels.
-
 ### [Shiny Investment](https://crystalw0810.github.io/portfolio/shiny-investment/)  
 *R · Shiny · ggplot2 · AWS EC2*
 
 Built and deployed an interactive dashboard to estimate portfolio returns across fixed income and U.S. equities.
+
+### [VR History Explorer](https://crystalw0810.github.io/portfolio/vr-history-explorer/)  
+*CoSpaces · Learning design*
+
+Worked on a team of four to design two panoramic history puzzles. Learners examine clues at Beijing Ancient Observatory and the Great Wall, then revisit their answers with hints from a virtual guide.
+
+### [New York State Test Results Analysis](https://crystalw0810.github.io/portfolio/new-york-state-test-results-analysis/)  
+*Python · JavaScript*
+
+Built an AI-assisted reanalysis of test participation at P.S. 183 and in District 2. The interactive report shows how missing scores could affect comparisons when 75.4% of students at the school and 48.0% across the district took the 2021 English exam.
+
+### [Social Network Analysis of MOOC Participation](https://crystalw0810.github.io/portfolio/mooc-social-network-analysis/)  
+*Python · JavaScript*
+
+Mapped 411,749 actions across 7,047 learners and 97 course activities in an AI-assisted reanalysis. Compared shared audiences and excluded dropout labels after finding 15,116 action IDs without matching labels.
 
 Publications
 ============
