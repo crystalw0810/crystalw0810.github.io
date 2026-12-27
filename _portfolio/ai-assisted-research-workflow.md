@@ -1,9 +1,11 @@
 ---
 title: "AI-Assisted Research Workflow for Humanities Scholars"
 short_title: "AI-Assisted Research Workflow"
-summary: "Helping a philosophy professor integrate AI into manuscript revision, literature retrieval and lecture preparation."
+summary: "Helping Professor Dachun Liu integrate AI into literature retrieval, manuscript revision and lecture preparation, and develop independent AI use."
 excerpt: "A research assistantship case study on the adoption of AI by a scholar outside computer science."
-order: 4
+order: 0
+featured: true
+primary: true
 preview: workflow
 topics: ["Research assistance", "AI literacy", "Workflow design"]
 evidence: "A real faculty research workflow; observed changes in preparation time and independent AI use."

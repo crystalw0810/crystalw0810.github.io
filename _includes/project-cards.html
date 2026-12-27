@@ -1,8 +1,32 @@
 {% include base_path %}
 {% assign projects = site.portfolio | sort: "order" %}
-{% assign featured = projects | where: "featured", true %}
+{% assign primary = projects | where: "primary", true | first %}
+{% assign featured = projects | where: "featured", true | where_exp: "p", "p.primary != true" %}
 {% assign research = projects | where_exp: "p", "p.featured != true" | where_exp: "p", "p.supporting != true" %}
 {% assign supporting = projects | where: "supporting", true %}
+{% if primary %}
+<article class="project-card project-card--primary" aria-labelledby="primary-project-title">
+  <div class="project-card__body">
+    <p class="case-meta">Research assistantship · Renmin University of China · Aug 2025 – Aug 2026</p>
+    <h3 id="primary-project-title" class="project-card__title"><a href="{{ base_path }}{{ primary.url }}">{{ primary.short_title | default: primary.title }}</a></h3>
+    <ul class="project-card__tags">
+      {% for t in primary.topics %}<li>{{ t }}</li>{% endfor %}
+    </ul>
+    <p class="project-card__summary">{{ primary.summary }}</p>
+    <p class="primary-project__links">
+      <a class="primary-project__button" href="{{ base_path }}{{ primary.url }}">Read research case study</a>
+      <a href="{{ base_path }}/portfolio/ai-chat-bridge/">Related project: AI Chat Bridge</a>
+    </p>
+  </div>
+  <div class="primary-project__visual">
+    {% include project-preview.html project=primary %}
+    <div class="primary-project__metrics">
+      <div><strong>7–8</strong><span>public lectures supported</span></div>
+      <div><strong>Months → weeks</strong><span>reported preparation time change (retrospective estimate)</span></div>
+    </div>
+  </div>
+</article>
+{% endif %}
 {% for group in (1..3) %}
   {% if group == 1 %}
     {% assign collection = featured %}

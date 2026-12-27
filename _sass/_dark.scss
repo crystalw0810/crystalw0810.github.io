@@ -373,3 +373,34 @@ input, textarea, select {
   #particles-js {display:none;}
   .masthead, #main, .page, .archive {animation:none !important;}
 }
+
+/* Highlight the principal research case without changing the surrounding project grid. */
+.project-card--primary {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,.86fr);
+  align-items:stretch;
+  border-color:#527596;
+  background:#131a24;
+  margin:0 0 1.25em;
+}
+.project-card--primary .project-card__body {padding:1.45em 1.5em;}
+.project-card--primary .case-meta {font-size:.78em;margin:0 0 .65em;color:#b9c0c7;}
+.project-card--primary .project-card__title {font-size:1.52em;line-height:1.25;margin:0 0 .56em;}
+.project-card--primary .project-card__summary {font-size:1em;line-height:1.55;margin:.2em 0 1.05em;}
+.primary-project__links {display:flex;flex-wrap:wrap;align-items:center;gap:.65em 1em;margin:auto 0 0;font-size:.86em;}
+.primary-project__button {display:inline-block;border-radius:6px;background:#9cc6ff;color:#101820!important;font-weight:700;text-decoration:none;padding:.6em .95em;}
+.primary-project__button:hover,.primary-project__button:focus {background:#c5dcff;color:#101820!important;}
+.primary-project__visual {display:flex;flex-direction:column;justify-content:center;min-width:0;border-left:1px solid #384d63;background:#101721;padding:.9em;}
+.primary-project__visual .project-preview {border:0;height:auto;min-height:105px;background:transparent;padding:.55em .2em;}
+.primary-project__metrics {display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:.65em;}
+.primary-project__metrics > div {display:flex;flex-direction:column;padding:.8em;background:#1b2837;border:1px solid #3c5873;border-radius:6px;min-width:0;}
+.primary-project__metrics strong {font-size:1.24em;line-height:1.2;color:#9cc6ff;}
+.primary-project__metrics span {font-size:.76em;line-height:1.4;color:#e8e8e8;margin-top:.38em;}
+@media(max-width:760px) {
+  .project-card--primary {grid-template-columns:1fr;}
+  .project-card--primary .project-card__body {padding:1.1em 1.15em;}
+  .project-card--primary .project-card__title {font-size:1.32em;}
+  .primary-project__visual {border-left:0;border-top:1px solid #384d63;padding:.8em 1em;}
+  .primary-project__visual .project-preview {min-height:74px;}
+  .primary-project__links {gap:.6em;}
+}
