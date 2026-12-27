@@ -302,8 +302,8 @@ input, textarea, select {
 .home-hero__actions {margin-top: .1em;}
 .home-hero__links {margin-top: .65em;}
 .home-projects, .wide-page {max-width: 65em;}
-.project-grid {grid-gap: 1em; margin-bottom: 1.8em;}
-.project-group-title {font-size: 1.28em; text-align: left; margin: 1.5em 0 .8em; color: $fg-strong;}
+.project-grid {grid-gap: 1.6em; margin-bottom: 2.35em;}
+.project-group-title {font-size: 1.28em; text-align: left; margin: 1.8em 0 1em; color: $fg-strong;}
 .project-card {display: flex; flex-direction: column; padding: 0; min-width: 0; overflow: hidden; background: rgba(16,16,20,.94);}
 .project-card__body {display: flex; flex: 1; flex-direction: column; padding: 1.05em 1.15em;}
 .project-card__title {font-size: 1.13em; margin: 0 0 .5em;}
@@ -381,7 +381,7 @@ input, textarea, select {
   align-items:stretch;
   border-color:#527596;
   background:#131a24;
-  margin:0 0 1.25em;
+  margin:0 0 1.6em;
 }
 .project-card--primary .project-card__body {padding:1.45em 1.5em;}
 .project-card--primary .case-meta {font-size:.78em;margin:0 0 .65em;color:#b9c0c7;}
@@ -403,4 +403,12 @@ input, textarea, select {
   .primary-project__visual {border-left:0;border-top:1px solid #384d63;padding:.8em 1em;}
   .primary-project__visual .project-preview {min-height:74px;}
   .primary-project__links {gap:.6em;}
+}
+
+/* Keep a consistent breathing room between project cards and section groups. */
+@media(max-width:699px) {
+  .project-grid {display:grid;grid-template-columns:minmax(0,1fr);grid-gap:1.2em;margin-bottom:1.9em;}
+  .project-grid .project-card {margin:0;}
+  .project-card--primary {margin-bottom:1.2em;}
+  .project-group-title {margin:1.5em 0 .9em;}
 }

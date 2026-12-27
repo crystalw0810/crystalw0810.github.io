@@ -53,7 +53,7 @@ redirect_from:
 <div class="cv-entry">
   <div class="cv-heading">
     <h3>Beijing International Studies University</h3>
-    <span class="cv-date">Sep 2016 – May 2020</span>
+    <span class="cv-date">Sep 2016 – Jun 2020</span>
   </div>
   <div class="cv-detail">Bachelor of Economics in Trade Economics</div>
 </div>
@@ -63,7 +63,7 @@ redirect_from:
 <div class="cv-entry">
   <div class="cv-heading">
     <h3>NYU Tandon School of Engineering</h3>
-    <span class="cv-date">Aug 2023</span>
+    <span class="cv-date">Mar 2023 – Aug 2023</span>
   </div>
   <div class="cv-detail">Preparatory Course for Graduate Studies in Computing <span style="display:inline-block; font-size:0.96em; font-weight:600">/ Completed with Distinction</span></div>
 </div>
