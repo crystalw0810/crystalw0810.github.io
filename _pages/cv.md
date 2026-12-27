@@ -52,6 +52,13 @@ Certificate
 Experience
 ==========
 
+### Research Assistant to Professor Dachun Liu  
+*Professor of Philosophy of Science and Technology, Renmin University of China · Aug 2025 – Aug 2026*
+
+- Introduced ChatGPT and Claude to help revise a book on the history of philosophy. Used Professor Liu’s chapter outlines to locate relevant passages and organized excerpts with citations for his review.
+- Researched case studies and drafted speeches and slides for 7–8 public lectures, including talks on the history of technology and the ethics of AI in education. Helped shorten lecture preparation from months to weeks.
+- Taught Professor Liu in person to refine prompts using his own Word documents and PowerPoint slides. He learned to request revisions and check AI responses independently.
+
 ### Tiz EdTech · Internship  
 *2022*
 
@@ -74,7 +81,7 @@ Built an AI-assisted reanalysis of test participation at P.S. 183 and in Distric
 ### [AI Chat Bridge](https://crystalw0810.github.io/portfolio/ai-chat-bridge/)  
 *Node.js · Messaging APIs*
 
-Designed an AI assistant that works inside familiar chat apps. Directed development with AI coding tools, including guided setup, voice input and separate conversation histories for each user.
+Designed an AI assistant that works inside familiar chat apps. Directed development with AI coding tools, including guided setup, voice input and separate conversation histories for each user. After my research assistantship, I configured the assistant for Professor Liu so he could send documents and request edits directly in WeChat.
 
 ### [VR History Explorer](https://crystalw0810.github.io/portfolio/vr-history-explorer/)  
 *CoSpaces · Learning design*
